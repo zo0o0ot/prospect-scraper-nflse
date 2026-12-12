@@ -1,0 +1,567 @@
+Rank,Peak,PlayerName,School,Position,RankingDateString,Projection,ProjectedTeam,State,Conference,ProjectedPoints
+1,1,Kayvon Thibodeaux,Oregon,EDGE,2021-11-03,1,DETROIT LIONS,Oregon,Pac 12,35
+2,2,Evan Neal,Alabama,OT,2021-11-03,4,JACKSONVILLE JAGUARS,Alabama,SEC,35
+3,1,Derek Stingley Jr.,LSU,CB,2021-11-03,3,PHILADELPHIA EAGLES,Louisiana,SEC,35
+4,3,Kyle Hamilton,Notre Dame,S,2021-11-03,9,PHILADELPHIA EAGLES,Indiana,FBS - Independent,35
+5,3,Aidan Hutchinson,Michigan,EDGE,2021-11-03,Possible 1st round pick,No Consensus Available,Michigan,Big Ten,35
+6,6,Matt Corral,Ole Miss,QB,2021-11-03,2,HOUSTON TEXANS,Mississippi,SEC,35
+7,7,Tyler Linderbaum,Iowa,IOL,2021-11-03,5,NEW YORK GIANTS,Iowa,Big Ten,35
+8,6,Kenyon Green,Texas A&M,IOL,2021-11-03,19,CAROLINA PANTHERS,Texas,SEC,35
+9,5,DeMarvin Leal,Texas A&M,DL,2021-11-03,7,NEW YORK JETS,Texas,SEC,35
+10,8,George Karlaftis,Purdue,EDGE,2021-11-03,16,DENVER BRONCOS,Indiana,Big Ten,35
+11,9,Malik Willis,Liberty,QB,2021-11-03,30,DETROIT LIONS,Virginia,FCS,30
+12,6,Andrew Booth Jr.,Clemson,CB,2021-11-03,8,PHILADELPHIA EAGLES,South Carolina,ACC,30
+13,1,Chris Olave,Ohio State,WR,2021-11-03,13,MIAMI DOLPHINS,Ohio,Big Ten,30
+14,6,Kaiir Elam,Florida,CB,2021-11-03,12,ATLANTA FALCONS,Florida,SEC,30
+15,9,Garrett Wilson,Ohio State,WR,2021-11-03,6,WASHINGTON FOOTBALL TEAM,Ohio,Big Ten,30
+16,3,Jordan Davis,Georgia,DL,2021-11-03,20,LOS ANGELES CHARGERS,Georgia,SEC,30
+17,7,Drake Jackson,USC,EDGE,2021-11-03,11,NEW YORK GIANTS,California,Pac 12,30
+18,18,Ikem Ekwonu,NC State,IOL,2021-11-03,10,NEW YORK JETS,North Carolina,ACC,30
+19,16,Ahmad Gardner,Cincinnati,CB,2021-11-03,14,MINNESOTA VIKINGS,Ohio,FBS - AAC,30
+20,1,Sam Howell,North Carolina,QB,2021-11-03,Possible 1st round pick,No Consensus Available,North Carolina,ACC,30
+21,18,Treylon Burks,Arkansas,WR,2021-11-03,17,CLEVELAND BROWNS,Arkansas,SEC,30
+22,8,Carson Strong,Nevada,QB,2021-11-03,23,NEW ORLEANS SAINTS,Nevada,FBS - Mountain West,30
+23,14,Charles Cross,Mississippi State,OT,2021-11-03,22,CINCINNATI BENGALS,Mississippi,SEC,30
+24,9,Christian Harris,Alabama,LB,2021-11-03,26,LAS VEGAS RAIDERS,Alabama,SEC,30
+25,23,Drake London,USC,WR,2021-11-03,15,NEW ENGLAND PATRIOTS,California,Pac 12,30
+26,24,Adam Anderson,Georgia,EDGE,2021-11-03,32,ARIZONA CARDINALS,Georgia,SEC,25
+27,14,Kingsley Enagbare,South Carolina,EDGE,2021-11-03,24,TAMPA BAY BUCCANEERS,South Carolina,SEC,25
+28,20,Trent McDuffie,Washington,CB,2021-11-03,18,KANSAS CITY CHIEFS,Washington,Pac 12,25
+29,24,Desmond Ridder,Cincinnati,QB,2021-11-03,Possible 1st round pick,No Consensus Available,Ohio,FBS - AAC,25
+30,29,Nakobe Dean,Georgia,LB,2021-11-03,Possible 1st round pick,No Consensus Available,Georgia,SEC,25
+31,13,Myjai Sanders,Cincinnati,EDGE,2021-11-03,27,DALLAS COWBOYS,Ohio,FBS - AAC,25
+32,32,Devin Lloyd,Utah,LB,2021-11-03,Possible 1st round pick,No Consensus Available,Utah,Pac 12,25
+33,18,Isaiah Spiller,Texas A&M,RB,2021-11-03,,,Texas,SEC,25
+34,14,Jaxson Kirkland,Washington,OT,2021-11-03,31,TENNESSEE TITANS,Washington,Pac 12,25
+35,24,Darian Kinnard,Kentucky,OT,2021-11-03,,,Kentucky,SEC,25
+36,36,Trevor Penning,Northern Iowa,OT,2021-11-03,29,BALTIMORE RAVENS,Iowa,FCS,20
+37,32,Nicholas Petit-Frere,Ohio State,OT,2021-11-03,,,Ohio,Big Ten,20
+38,13,Jalen Wydermyer,Texas A&M,TE,2021-11-03,,,Texas,SEC,20
+39,1,Spencer Rattler,Oklahoma,QB,2021-11-03,,,Oklahoma,Big 12,20
+40,16,Jordan Battle,Alabama,S,2021-11-03,,,Alabama,SEC,20
+41,5,George Pickens,Georgia,WR,2021-11-03,25,BUFFALO BILLS,Georgia,SEC,20
+42,26,Sean Rhyan,UCLA,OT,2021-11-03,,,California,Pac 12,20
+43,13,Zach Harrison,Ohio State,EDGE,2021-11-03,,,Ohio,Big Ten,20
+44,3,Justyn Ross,Clemson,WR,2021-11-03,28,GREEN BAY PACKERS,South Carolina,ACC,20
+45,45,Jahan Dotson,Penn State,WR,2021-11-03,,,Pennsylvania,Big Ten,20
+46,16,Breece Hall,Iowa State,RB,2021-11-03,,,Iowa,Big 12,20
+47,36,David Bell,Purdue,WR,2021-11-03,,,Indiana,Big Ten,20
+48,18,John Metchie III,Alabama,WR,2021-11-03,,,Alabama,SEC,20
+49,44,Daxton Hill,Michigan,S,2021-11-03,,,Michigan,Big Ten,20
+50,14,Zion Nelson,Miami (FL),OT,2021-11-03,,,Florida,ACC,20
+51,22,Perrion Winfrey,Oklahoma,DL,2021-11-03,,,Oklahoma,Big 12,20
+52,20,Brandon Joseph,Northwestern,S,2021-11-03,,,Illinois,Big Ten,20
+53,31,Roger McCreary,Auburn,CB,2021-11-03,,,Alabama,SEC,20
+54,23,Josh Jobe,Alabama,CB,2021-11-03,,,Alabama,SEC,20
+55,1,Derion Kendrick,Georgia,CB,2021-11-03,,,Georgia,SEC,20
+56,37,Thayer Munford,Ohio State,OT,2021-11-03,,,Ohio,Big Ten,20
+57,24,Abraham Lucas,Washington State,OT,2021-11-03,,,Washington,Pac 12,20
+58,46,Jalen Catalon,Arkansas,S,2021-11-03,,,Arkansas,SEC,20
+59,59,Khalil Shakir,Boise State,WR,2021-11-03,,,Idaho,FBS - Mountain West,20
+60,6,Daniel Faalele,Minnesota,OT,2021-11-03,,,Minnesota,Big Ten,15
+61,37,Nik Bonitto,Oklahoma,EDGE,2021-11-03,,,Oklahoma,Big 12,15
+62,61,Martin Emerson,Mississippi State,CB,2021-11-03,,,Mississippi,SEC,15
+63,51,Brandon Smith,Penn State,LB,2021-11-03,,,Pennsylvania,Big Ten,15
+64,59,Zach Charbonnet,UCLA,RB,2021-11-03,,,California,Pac 12,15
+65,48,Kyren Williams,Notre Dame,RB,2021-11-03,,,Indiana,FBS - Independent,15
+66,46,Lewis Cine,Georgia,S,2021-11-03,,,Georgia,SEC,15
+67,56,Henry To'oto'o,Alabama,LB,2021-11-03,,,Alabama,SEC,15
+68,68,Kenny Pickett,Pitt,QB,2021-11-03,21,PITTSBURGH STEELERS,Pennsylvania,ACC,15
+69,66,Jaquan Brisker,Penn State,S,2021-11-03,,,Pennsylvania,Big Ten,15
+70,1,Bubba Bolden,Miami (FL),S,2021-11-03,,,Florida,ACC,15
+71,4,Rasheed Walker,Penn State,OT,2021-11-03,,,Pennsylvania,Big Ten,10
+72,62,Mykael Wright,Oregon,CB,2021-11-03,,,Oregon,Pac 12,10
+73,16,Romeo Doubs,Nevada,WR,2021-11-03,,,Nevada,FBS - Mountain West,10
+74,17,Trey McBride,Colorado State,TE,2021-11-03,,,Colorado,FBS - Mountain West,10
+75,10,Brenton Cox Jr.,Florida,EDGE,2021-11-03,,,Florida,SEC,10
+76,18,Zion Johnson,Boston College,IOL,2021-11-03,,,Massachusetts,ACC,10
+77,73,Jalen Tolbert,South Alabama,WR,2021-11-03,,,Alabama,FBS - Sun Belt,10
+78,38,DeMarvion Overshown,Texas,LB,2021-11-03,,,Texas,Big 12,10
+79,56,Jeremy Ruckert,Ohio State,TE,2021-11-03,,,Ohio,Big Ten,10
+80,66,Jamaree Salyer,Georgia,IOL,2021-11-03,,,Georgia,SEC,10
+81,81,Kenneth Walker III,Michigan State,RB,2021-11-03,,,Michigan,Big Ten,10
+82,24,Jahleel Billingsley,Alabama,TE,2021-11-03,,,Alabama,SEC,10
+83,13,Jarrett Patterson,Notre Dame,IOL,2021-11-03,,,Indiana,FBS - Independent,10
+84,19,Sevyn Banks,Ohio State,CB,2021-11-03,,,Ohio,Big Ten,10
+85,58,Nolan Smith,Georgia,EDGE,2021-11-03,,,Georgia,SEC,10
+86,27,Charlie Kolar,Iowa State,TE,2021-11-03,,,Iowa,Big 12,10
+87,14,Haskell Garrett,Ohio State,DL,2021-11-03,,,Ohio,Big Ten,10
+88,79,Zakoby McClain,Auburn,LB,2021-11-03,,,Alabama,SEC,10
+89,89,Jermaine Johnson,Florida State,EDGE,2021-11-03,,,Florida,ACC,10
+90,32,Ventrell Miller,Florida,LB,2021-11-03,,,Florida,SEC,10
+91,60,Isaiah Likely,Coastal Carolina,TE,2021-11-03,,,South Carolina,FCS,10
+92,57,Isaiah Thomas,Oklahoma,EDGE,2021-11-03,,,Oklahoma,Big 12,10
+93,91,Jaivon Heiligh,Coastal Carolina,WR,2021-11-03,,,South Carolina,FCS,10
+94,90,Devonte Wyatt,Georgia,DL,2021-11-03,,,Georgia,SEC,10
+95,95,Jameson Williams,Alabama,WR,2021-11-03,,,Alabama,SEC,10
+96,39,Tre'Vius Hodges-Tomlinson,TCU,CB,2021-11-03,,,Texas,Big 12,10
+97,48,Tyler Davis,Clemson,DL,2021-11-03,,,South Carolina,ACC,10
+98,3,Nick Broeker,Ole Miss,OT,2021-11-03,,,Mississippi,SEC,10
+99,48,Zion Tupuola-Fetui,Washington,EDGE,2021-11-03,,,Washington,Pac 12,10
+100,8,Kedon Slovis,USC,QB,2021-11-03,,,California,Pac 12,10
+101,97,Arnold Ebiketie,Penn State,EDGE,2021-11-03,,,Pennsylvania,Big Ten,8
+102,15,Phidarian Mathis,Alabama,DL,2021-11-03,,,Alabama,SEC,8
+103,4,Owen Pappoe,Auburn,LB,2021-11-03,,,Alabama,SEC,8
+104,59,Ricky Stromberg,Arkansas,IOL,2021-11-03,,,Arkansas,SEC,8
+105,80,Brian Robinson Jr.,Alabama,RB,2021-11-03,,,Alabama,SEC,8
+106,53,Tykee Smith,Georgia,S,2021-11-03,,,Georgia,SEC,8
+107,55,Cade Otton,Washington,TE,2021-11-03,,,Washington,Pac 12,8
+108,61,Zay Flowers,Boston College,WR,2021-11-03,,,Massachusetts,ACC,8
+109,106,Amare Barno,Virginia Tech,EDGE,2021-11-03,,,Virginia,ACC,8
+110,101,Wan'Dale Robinson,Kentucky,WR,2021-11-03,,,Kentucky,SEC,8
+111,55,Demani Richardson,Texas A&M,S,2021-11-03,,,Texas,SEC,8
+112,70,Grayson McCall,Coastal Carolina,QB,2021-11-03,,,South Carolina,FCS,8
+113,93,Smoke Monday,Auburn,S,2021-11-03,,,Alabama,SEC,8
+114,71,Jayden Daniels,Arizona State,QB,2021-11-03,,,Arizona,Pac 12,8
+115,42,Dohnovan West,Arizona State,IOL,2021-11-03,,,Arizona,Pac 12,8
+116,116,Bernhard Raimann,Central Michigan,OT,2021-11-03,,,Michigan,FBS - MAC,8
+117,72,Edefuan Ulofoshio,Washington,LB,2021-11-03,,,Washington,Pac 12,8
+118,26,Alec Lindstrom,Boston College,IOL,2021-11-03,,,Massachusetts,ACC,8
+119,7,Zamir White,Georgia,RB,2021-11-03,,,Georgia,SEC,8
+120,56,Tiawan Mullen,Indiana,CB,2021-11-03,,,Indiana,Big Ten,8
+121,63,Jermayne Lole,Arizona State,DL,2021-11-03,,,Arizona,Pac 12,7
+122,67,Christopher Hinton,Michigan,DL,2021-11-03,,,Michigan,Big Ten,7
+123,58,Avery Young,Rutgers,CB,2021-11-03,,,New Jersey,Big Ten,7
+124,71,Jerrion Ealy,Ole Miss,RB,2021-11-03,,,Mississippi,SEC,7
+125,108,Sam LaPorta,Iowa,TE,2021-11-03,,,Iowa,Big Ten,7
+126,66,Garrett Williams,Syracuse,CB,2021-11-03,,,New York,ACC,7
+127,46,Ainias Smith,Texas A&M,WR,2021-11-03,,,Texas,SEC,7
+128,84,Lecitus Smith,Virginia Tech,IOL,2021-11-03,,,Virginia,ACC,7
+129,76,Ed Ingram,LSU,IOL,2021-11-03,,,Louisiana,SEC,7
+130,13,Reggie Roberson Jr.,SMU,WR,2021-11-03,,,Texas,FBS - AAC,7
+131,121,Zachary Carter,Florida,DL,2021-11-03,,,Florida,SEC,7
+132,66,Travis Jones,UConn,DL,2021-11-03,,,Connecticut,FBS - AAC,7
+133,48,Tyreke Smith,Ohio State,EDGE,2021-11-03,,,Ohio,Big Ten,7
+134,106,Emil Ekiyor Jr.,Alabama,IOL,2021-11-03,,,Alabama,SEC,7
+135,93,Marcus Hooker,Ohio State,S,2021-11-03,,,Ohio,Big Ten,7
+136,54,James Empey,BYU,IOL,2021-11-03,,,Utah,FBS - Independent,7
+137,94,Mike Rose,Iowa State,LB,2021-11-03,,,Iowa,Big 12,7
+138,69,Kyler Gordon,Washington,CB,2021-11-03,,,Washington,Pac 12,7
+139,110,Rachaad White,Arizona State,RB,2021-11-03,,,Arizona,Pac 12,7
+140,19,Tariq Castro-Fields,Penn State,CB,2021-11-03,,,Pennsylvania,Big Ten,7
+141,21,Merlin Robertson,Arizona State,LB,2021-11-03,,,Arizona,Pac 12,7
+142,86,Myron Cunningham,Arkansas,OT,2021-11-03,,,Arkansas,SEC,7
+143,33,Jack Sanborn,Wisconsin,LB,2021-11-03,,,Wisconsin,Big Ten,7
+144,14,Cade Mays,Tennessee,IOL,2021-11-03,,,Tennessee,SEC,7
+145,113,Zacch Pickens,South Carolina,DL,2021-11-03,,,South Carolina,SEC,7
+146,112,Mohamed Ibrahim,Minnesota,RB,2021-11-03,,,Minnesota,Big Ten,7
+147,14,J.T. Daniels,Georgia,QB,2021-11-03,,,Georgia,SEC,7
+148,78,Jalen Green,Texas,CB,2021-11-03,,,Texas,Big 12,7
+149,96,Kevin Harris,South Carolina,RB,2021-11-03,,,South Carolina,SEC,7
+150,44,C.J. Verdell,Oregon,RB,2021-11-03,,,Oregon,Pac 12,7
+151,131,Jake Haener,Fresno State,QB,2021-11-03,,,California,FBS - Mountain West,6
+152,99,Jordan Strachan,South Carolina,EDGE,2021-11-03,,,South Carolina,SEC,6
+153,42,Noah Daniels,TCU,CB,2021-11-03,,,Texas,Big 12,6
+154,105,Travon Walker,Georgia,DL,2021-11-03,,,Georgia,SEC,6
+155,122,Jordan McFadden,Clemson,OT,2021-11-03,,,South Carolina,ACC,6
+156,81,Tyler Allgeier,BYU,RB,2021-11-03,,,Utah,FBS - Independent,6
+157,54,Logan Brown,Wisconsin,OT,2021-11-03,,,Wisconsin,Big Ten,6
+158,112,Dontay Demus Jr.,Maryland,WR,2021-11-03,,,Maryland,Big Ten,6
+159,74,Ochaun Mathis,TCU,EDGE,2021-11-03,,,Texas,Big 12,6
+160,135,Brennan Armstrong,Virginia,QB,2021-11-03,,,Virginia,ACC,6
+161,96,Wanya Morris,Oklahoma,OT,2021-11-03,,,Oklahoma,Big 12,6
+162,129,Will Levis,Kentucky,QB,2021-11-03,,,Kentucky,SEC,6
+163,74,Joseph Ngata,Clemson,WR,2021-11-03,,,South Carolina,ACC,6
+164,55,Mike Jones Jr.,LSU,LB,2021-11-03,,,Louisiana,SEC,6
+165,31,Xavier Thomas,Clemson,EDGE,2021-11-03,,,South Carolina,ACC,6
+166,136,Leddie Brown,West Virginia,RB,2021-11-03,,,West Virginia,Big 12,6
+167,137,Mataeo Durant,Duke,RB,2021-11-03,,,North Carolina,ACC,6
+168,122,Bo Nix,Auburn,QB,2021-11-03,,,Alabama,SEC,6
+169,94,Justin Eboigbe,Alabama,DL,2021-11-03,,,Alabama,SEC,6
+170,16,Myron Tagovailoa-Amosa,Notre Dame,DL,2021-11-03,,,Indiana,FBS - Independent,6
+171,55,Ty Fryfogle,Indiana,WR,2021-11-03,,,Indiana,Big Ten,6
+172,60,Phil Jurkovec,Boston College,QB,2021-11-03,,,Massachusetts,ACC,6
+173,168,Braxton Jones,Southern Utah,OT,2021-11-03,,,Utah,FCS,6
+174,120,Jake Venables,Clemson,LB,2021-11-03,,,South Carolina,ACC,6
+175,130,Coby Bryant,Cincinnati,CB,2021-11-03,,,Ohio,FBS - AAC,6
+176,121,Chris Rodriguez Jr.,Kentucky,RB,2021-11-03,,,Kentucky,SEC,6
+177,110,Josh Whyle,Cincinnati,TE,2021-11-03,,,Ohio,FBS - AAC,6
+178,84,Verone McKinley III,Oregon,S,2021-11-03,,,Oregon,Pac 12,6
+179,106,Micah McFadden,Indiana,LB,2021-11-03,,,Indiana,Big Ten,6
+180,129,Jalen Pitre,Baylor,S,2021-11-03,,,Texas,Big 12,6
+181,120,Nehemiah Pritchett,Auburn,CB,2021-11-03,,,Alabama,SEC,5
+182,52,Austin Stogner,Oklahoma,TE,2021-11-03,,,Oklahoma,Big 12,5
+183,128,Kevin Austin Jr.,Notre Dame,WR,2021-11-03,,,Indiana,FBS - Independent,5
+184,181,John Michael Schmitz,Minnesota,IOL,2021-11-03,,,Minnesota,Big Ten,5
+185,134,Will McDonald IV,Iowa State,LB,2021-11-03,,,Iowa,Big 12,5
+186,151,Thomas Booker,Stanford,DL,2021-11-03,,,California,Pac 12,5
+187,157,Logan Bruss,Wisconsin,IOL,2021-11-03,,,Wisconsin,Big Ten,5
+188,99,Cole Turner,Nevada,TE,2021-11-03,,,Nevada,FBS - Mountain West,5
+189,137,A.J. Hampton,Northwestern,CB,2021-11-03,,,Illinois,Big Ten,5
+190,105,Taron Vincent,Ohio State,DL,2021-11-03,,,Ohio,Big Ten,5
+191,64,Payton Wilson,NC State,LB,2021-11-03,,,North Carolina,ACC,5
+192,93,Allie Green IV,Missouri,CB,2021-11-03,,,Missouri,SEC,5
+193,68,Sam Williams,Ole Miss,EDGE,2021-11-03,,,Mississippi,SEC,5
+194,191,Josh Paschal,Kentucky,EDGE,2021-11-03,,,Kentucky,SEC,5
+195,126,Jeremiah Moon,Florida,EDGE,2021-11-03,,,Florida,SEC,5
+196,144,Brandon Thomas,Memphis,RB,2021-11-03,,,Tennessee,FBS - AAC,5
+197,146,O'Cyrus Torrence,Louisiana-Lafayette,IOL,2021-11-03,,,Louisiana,FBS - Sun Belt,5
+198,148,Dontario Drummond,Ole Miss,WR,2021-11-03,,,Mississippi,SEC,5
+199,106,Kyu Blu Kelly,Stanford,CB,2021-11-03,,,California,Pac 12,5
+200,147,Dorian Williams,Tulane,LB,2021-11-03,,,Louisiana,FBS - AAC,5
+201,192,Dare Rosenthal,Kentucky,OT,2021-11-03,,,Kentucky,SEC,5
+202,149,Tanner Mordecai,SMU,QB,2021-11-03,,,Texas,FBS - AAC,5
+203,110,Tyler Smith,Tulsa,OT,2021-11-03,,,Oklahoma,FBS - AAC,5
+204,9,Obinna Eze,TCU,OT,2021-11-03,,,Texas,Big 12,5
+205,150,Leo Chenal,Wisconsin,LB,2021-11-03,,,Wisconsin,Big Ten,5
+206,138,Grant Morgan,Arkansas,LB,2021-11-03,,,Arkansas,SEC,5
+207,66,Boye Mafe,Minnesota,EDGE,2021-11-03,,,Minnesota,Big Ten,5
+208,30,Kolby Harvell-Peel,Oklahoma State,S,2021-11-03,,,Oklahoma,Big 12,5
+209,91,Zonovan Knight,NC State,RB,2021-11-03,,,North Carolina,ACC,5
+210,53,Cory Durden,NC State,DL,2021-11-03,,,North Carolina,ACC,5
+211,116,Sheridan Jones,Clemson,CB,2021-11-03,,,South Carolina,ACC,5
+212,160,Victor Curne,Washington,OT,2021-11-03,,,Washington,Pac 12,5
+213,76,Jeffrey Gunter,Coastal Carolina,EDGE,2021-11-03,,,South Carolina,FCS,5
+214,162,Tyler Goodson,Iowa,RB,2021-11-03,,,Iowa,Big Ten,5
+215,73,Marquis Hayes,Oklahoma,IOL,2021-11-03,,,Oklahoma,Big 12,5
+216,135,Greg Dulcich,UCLA,TE,2021-11-03,,,California,Pac 12,5
+217,163,Sincere McCormick,UTSA,RB,2021-11-03,,,Texas,FBS - CUSA,5
+218,60,D.J. Dale,Alabama,DL,2021-11-03,,,Alabama,SEC,5
+219,116,Logan Hall,Houston,EDGE,2021-11-03,,,Texas,FBS - AAC,5
+220,85,Ali Gaye,LSU,EDGE,2021-11-03,,,Louisiana,SEC,5
+221,59,Kennedy Brooks,Oklahoma,RB,2021-11-03,,,Oklahoma,Big 12,5
+222,164,Damon Miller,UAB,S,2021-11-03,,,Alabama,FBS - CUSA,5
+223,98,Kaleb Eleby,Western Michigan,QB,2021-11-03,,,Michigan,FBS - MAC,5
+224,222,Luke Wattenberg,Washington,IOL,2021-11-03,,,Washington,Pac 12,5
+225,19,Trey Dean III,Florida,S,2021-11-03,,,Florida,SEC,5
+226,198,Matt Hankins,Iowa,CB,2021-11-03,,,Iowa,Big Ten,5
+227,181,Jack Coan,Notre Dame,QB,2021-11-03,,,Indiana,FBS - Independent,5
+228,169,Calvin Austin III,Memphis,WR,2021-11-03,,,Tennessee,FBS - AAC,5
+229,155,Greg Eisworth II,Iowa State,S,2021-11-03,,,Iowa,Big 12,5
+230,138,Chris Smith II,Georgia,S,2021-11-03,,,Georgia,SEC,5
+231,204,Derick Hall,Auburn,EDGE,2021-11-03,,,Alabama,SEC,5
+232,93,Jack Campbell,Iowa,LB,2021-11-03,,,Iowa,Big Ten,5
+233,179,Gerrit Prince,UAB,TE,2021-11-03,,,Alabama,FBS - CUSA,5
+234,107,Channing Tindall,Georgia,LB,2021-11-03,,,Georgia,SEC,5
+235,103,Tre Turner,Virginia Tech,WR,2021-11-03,,,Virginia,ACC,5
+236,112,Tanner McKee,Stanford,QB,2021-11-03,,,California,Pac 12,5
+237,237,Darrian Beavers,Cincinnati,LB,2021-11-03,,,Ohio,FBS - AAC,5
+238,18,Jake Ferguson,Wisconsin,TE,2021-11-03,,,Wisconsin,Big Ten,5
+239,200,Amari Gainer,Florida State,LB,2021-11-03,,,Florida,ACC,5
+240,217,Max Mitchell,Louisiana-Lafayette,OT,2021-11-03,,,Louisiana,FBS - Sun Belt,5
+241,16,Chase Lucas,Arizona State,CB,2021-11-03,,,Arizona,Pac 12,5
+242,219,Jalen Cropper,Fresno State,WR,2021-11-03,,,California,FBS - Mountain West,5
+243,136,Terrel Bernard,Baylor,LB,2021-11-03,,,Texas,Big 12,5
+244,183,Luke Matthews,Texas A&M,IOL,2021-11-03,,,Texas,SEC,5
+245,245,Grant Calcaterra,SMU,TE,2021-11-03,,,Texas,FBS - AAC,5
+246,220,Jermaine Waller,Virginia Tech,CB,2021-11-03,,,Virginia,ACC,5
+247,92,Erik Ezukanma,Texas Tech,WR,2021-11-03,,,Texas,Big 12,5
+248,248,Darrian Dalcourt,Alabama,IOL,2021-11-03,,,Alabama,SEC,5
+249,132,Colin Newell,Iowa State,IOL,2021-11-03,,,Iowa,Big 12,5
+250,225,Bailey Zappe,Western Kentucky,QB,2021-11-03,,,Kentucky,FBS - CUSA,5
+251,234,Riley Moss,Iowa,CB,2021-11-03,,,Iowa,Big Ten,2
+252,220,Justin Shaffer,Georgia,IOL,2021-11-03,,,Georgia,SEC,2
+253,212,Ameer Speed,Georgia,CB,2021-11-03,,,Georgia,SEC,2
+254,98,Jadon Haselwood,Oklahoma,WR,2021-11-03,,,Oklahoma,Big 12,2
+255,224,Cordale Flott,LSU,CB,2021-11-03,,,Louisiana,SEC,2
+256,215,Akeem Dent,Florida State,CB,2021-11-03,,,Florida,ACC,2
+257,216,Mohamoud Diabate,Florida,LB,2021-11-03,,,Florida,SEC,2
+258,217,Mycah Pittman,Oregon,WR,2021-11-03,,,Oregon,Pac 12,2
+259,190,Doug Kramer,Illinois,IOL,2021-11-03,,,Illinois,Big Ten,2
+260,260,Nathan Pickering,Mississippi State,DL,2021-11-03,,,Mississippi,SEC,2
+261,228,Doug Nester,West Virginia,IOL,2021-11-03,,,West Virginia,Big 12,2
+262,210,Cole Fotheringham,Utah,TE,2021-11-03,,,Utah,Pac 12,2
+263,219,Andrew Stueber,Michigan,OT,2021-11-03,,,Michigan,Big Ten,2
+264,9,Damone Clark,LSU,LB,2021-11-03,,,Louisiana,SEC,2
+265,164,Jaelyn Duncan,Maryland,OT,2021-11-03,,,Maryland,Big Ten,2
+266,223,Kellen Diesch,Arizona State,OT,2021-11-03,,,Arizona,Pac 12,2
+267,171,Emeka Emezie,NC State,WR,2021-11-03,,,North Carolina,ACC,2
+268,267,Jalen Redmond,Oklahoma,DL,2021-11-03,,,Oklahoma,Big 12,2
+269,133,Isaac Taylor-Stuart,USC,CB,2021-11-03,,,California,Pac 12,2
+270,197,Sean Dykes,Memphis,TE,2021-11-03,,,Tennessee,FBS - AAC,2
+271,271,P.J. Mustipher,Penn State,DL,2021-11-03,,,Pennsylvania,Big Ten,2
+272,231,Bryan Hudson,Louisville,IOL,2021-11-03,,,Kentucky,ACC,2
+273,273,Pierre Strong Jr.,South Dakota State,RB,2021-11-03,,,South Dakota,FCS,2
+274,200,Dontayvion Wicks,Virginia,WR,2021-11-03,,,Virginia,ACC,2
+275,201,Kyle Phillips,UCLA,WR,2021-11-03,,,California,Pac 12,2
+276,154,Tyrique Stevenson,Miami (FL),CB,2021-11-03,,,Florida,ACC,2
+277,277,Michael Barrett,Michigan,LB,2021-11-03,,,Michigan,Big Ten,2
+278,140,Nate Landman,Colorado,LB,2021-11-03,,,Colorado,Pac 12,2
+279,231,Alex Forsyth,Oregon,IOL,2021-11-03,,,Oregon,Pac 12,2
+280,202,Jonathan Mingo,Ole Miss,WR,2021-11-03,,,Mississippi,SEC,2
+281,201,Robert Cooper,Florida State,DL,2021-11-03,,,Florida,ACC,2
+282,251,Blaise Andries,Minnesota,OT,2021-11-03,,,Minnesota,Big Ten,2
+283,27,Tyler Vrabel,Boston College,OT,2021-11-03,,,Massachusetts,ACC,2
+284,170,Tyler Snead,East Carolina,WR,2021-11-03,,,North Carolina,FBS - AAC,2
+285,285,Ryan Van Demark,UConn,OT,2021-11-03,,,Connecticut,FBS - AAC,2
+286,241,Hassan Haskins,Michigan,RB,2021-11-03,,,Michigan,Big Ten,2
+287,166,Jerrod Clark,Coastal Carolina,DL,2021-11-03,,,South Carolina,FCS,2
+288,131,Isaiah Foskey,Notre Dame,EDGE,2021-11-03,,,Indiana,FBS - Independent,2
+289,65,Akayleb Evans,Missouri,CB,2021-11-03,,,Missouri,SEC,2
+290,290,Jeremy James,Ole Miss,IOL,2021-11-03,,,Mississippi,SEC,2
+291,239,Armani Chatman,Virginia Tech,CB,2021-11-03,,,Virginia,ACC,2
+292,101,Jaquarii Roberson,Wake Forest,WR,2021-11-03,,,North Carolina,ACC,2
+293,86,Eric Gray,Oklahoma,RB,2021-11-03,,,Oklahoma,Big 12,2
+294,58,Graham Mertz,Wisconsin,QB,2021-11-03,,,Wisconsin,Big Ten,2
+295,249,Tyler Johnson,Arizona State,DL,2021-11-03,,,Arizona,Pac 12,2
+296,296,Liam Shanahan,LSU,IOL,2021-11-03,,,Louisiana,SEC,2
+297,251,Ryan Nelson,Virginia,OT,2021-11-03,,,Virginia,ACC,2
+298,114,Ellis Brooks,Penn State,LB,2021-11-03,,,Pennsylvania,Big Ten,2
+299,285,Carter Warren,Pitt,OT,2021-11-03,,,Pennsylvania,ACC,2
+300,128,Jayden Peevy,Texas A&M,DL,2021-11-03,,,Texas,SEC,2
+301,57,Tyler Shough,Texas Tech,QB,2021-11-03,,,Texas,Big 12,1
+302,158,Isaiah Pola-Mao,USC,S,2021-11-03,,,California,Pac 12,1
+303,224,Arron Mosby,Fresno State,EDGE,2021-11-03,,,California,FBS - Mountain West,1
+304,248,Brant Kuithe,Utah,TE,2021-11-03,,,Utah,Pac 12,1
+305,304,Lannden Zanders,Clemson,S,2021-11-03,,,South Carolina,ACC,1
+306,258,Spencer Petras,Iowa,QB,2021-11-03,,,Iowa,Big Ten,1
+307,19,Dante Stills,West Virginia,DL,2021-11-03,,,West Virginia,Big 12,1
+308,136,Ronnie Rivers,Fresno State,RB,2021-11-03,,,California,FBS - Mountain West,1
+309,117,Calijah Kancey,Pitt,DL,2021-11-03,,,Pennsylvania,ACC,1
+310,143,Demetrius Taylor,Appalachian State,DL,2021-11-03,,,North Carolina,FBS - Sun Belt,1
+311,137,Nick Cross,Maryland,S,2021-11-03,,,Maryland,Big Ten,1
+312,164,Josh Ross,Michigan,LB,2021-11-03,,,Michigan,Big Ten,1
+313,158,Ayodele Adeoye,Texas,EDGE,2021-11-03,,,Texas,Big 12,1
+314,312,Jesse Luketa,Penn State,LB,2021-11-03,,,Pennsylvania,Big Ten,1
+315,264,Teradja Mitchell,Ohio State,LB,2021-11-03,,,Ohio,Big Ten,1
+316,132,Steven Gilmore,Marshall,CB,2021-11-03,,,West Virginia,FBS - CUSA,1
+317,119,Viliami Fehoko,San Jose State,EDGE,2021-11-03,,,California,FBS - Mountain West,1
+318,28,Jordan Williams,Virginia Tech,DL,2021-11-03,,,Virginia,ACC,1
+319,266,Jerome Ford,Cincinnati,RB,2021-11-03,,,Ohio,FBS - AAC,1
+320,129,Cam Taylor-Britt,Nebraska,CB,2021-11-03,,,Nebraska,Big Ten,1
+321,193,Chad Muma,Wyoming,LB,2021-11-03,,,Wyoming,FBS - Mountain West,1
+322,136,Byron Young,Alabama,EDGE,2021-11-03,,,Alabama,SEC,1
+323,82,Frank Ladson Jr.,Clemson,WR,2021-11-03,,,South Carolina,ACC,1
+324,180,Shaun Jolly,Appalachian State,CB,2021-11-03,,,North Carolina,FBS - Sun Belt,1
+325,323,Sam Okuayinonu,Maryland,DL,2021-11-03,,,Maryland,Big Ten,1
+326,261,Quay Walker,Georgia,LB,2021-11-03,,,Georgia,SEC,1
+327,272,Eugene Asante,North Carolina,LB,2021-11-03,,,North Carolina,ACC,1
+328,104,Joey Porter Jr.,Penn State,CB,2021-11-03,,,Pennsylvania,Big Ten,1
+329,112,Will Mallory,Miami (FL),TE,2021-11-03,,,Florida,ACC,1
+330,160,Chris Autman-Bell,Minnesota,WR,2021-11-03,,,Minnesota,Big Ten,1
+331,19,Kuony Deng,California,LB,2021-11-03,,,California,Pac 12,1
+332,50,T'Vondre Sweat,Texas,DL,2021-11-03,,,Texas,Big 12,1
+333,259,Brandon Pili,USC,DL,2021-11-03,,,California,Pac 12,1
+334,131,Ronnie Bell,Michigan,WR,2021-11-03,,,Michigan,Big Ten,1
+335,281,George Moore,Oregon,OT,2021-11-03,,,Oregon,Pac 12,1
+336,144,Dillon Gabriel,UCF,QB,2021-11-03,,,Florida,FBS - AAC,1
+337,284,DaShaun White,Oklahoma,LB,2021-11-03,,,Oklahoma,Big 12,1
+338,285,Jonathan Ford,Miami (FL),DL,2021-11-03,,,Florida,ACC,1
+339,101,Cordell Volson,North Dakota State,OT,2021-11-03,,,North Dakota,FCS,1
+340,122,Theo Wease,Oklahoma,WR,2021-11-03,,,Oklahoma,Big 12,1
+341,179,Delarrin Turner-Yell,Oklahoma,S,2021-11-03,,,Oklahoma,Big 12,1
+342,292,Michael Turk,Oklahoma,P,2021-11-03,,,Oklahoma,Big 12,1
+343,150,Drew White,Notre Dame,LB,2021-11-03,,,Indiana,FBS - Independent,1
+344,295,Harry Miller,Ohio State,IOL,2021-11-03,,,Ohio,Big Ten,1
+345,12,Kenderick Duncan Jr.,Louisville,S,2021-11-03,,,Kentucky,ACC,1
+346,73,Emory Jones,Florida,QB,2021-11-03,,,Florida,SEC,1
+347,151,Tanner Morgan,Minnesota,QB,2021-11-03,,,Minnesota,Big Ten,1
+348,128,Colby Wooden,Auburn,DL,2021-11-03,,,Alabama,SEC,1
+349,191,James Mitchell,Virginia Tech,TE,2021-11-03,,,Virginia,ACC,1
+350,300,Qwuantrezz Knight,UCLA,S,2021-11-03,,,California,Pac 12,1
+351,263,Braylon Sanders,Ole Miss,WR,2021-11-03,,,Mississippi,SEC,1
+352,183,Tyree Johnson,Texas A&M,EDGE,2021-11-03,,,Texas,SEC,1
+353,303,Josh Lugg,Notre Dame,OT,2021-11-03,,,Indiana,FBS - Independent,1
+354,108,Dion Novil,North Texas,DL,2021-11-03,,,Texas,FBS - CUSA,1
+355,305,Josh Proctor,Ohio State,S,2021-11-03,,,Ohio,Big Ten,1
+356,8,DeAngelo Malone,Western Kentucky,EDGE,2021-11-03,,,Kentucky,FBS - CUSA,1
+357,224,David Ojabo,Michigan,EDGE,2021-11-03,,,Michigan,Big Ten,1
+358,307,Warren McClendon,Georgia,IOL,2021-11-03,,,Georgia,SEC,1
+359,216,Amari Burney,Florida,EDGE,2021-11-03,,,Florida,SEC,1
+360,125,Olakunle Fatukasi,Rutgers,LB,2021-11-03,,,New Jersey,Big Ten,1
+361,188,Charleston Rambo,Miami (FL),WR,2021-11-03,,,Florida,ACC,1
+362,123,Austin Jones,Stanford,RB,2021-11-03,,,California,Pac 12,1
+363,50,Leon O'Neal Jr.,Texas A&M,S,2021-11-03,,,Texas,SEC,1
+364,314,Mykel Jones,Tulane,WR,2021-11-03,,,Louisiana,FBS - AAC,1
+365,256,Brad Hawkins,Michigan,S,2021-11-03,,,Michigan,Big Ten,1
+366,233,James Skalski,Clemson,LB,2021-11-03,,,South Carolina,ACC,1
+367,319,Raheem Blackshear,Virginia Tech,RB,2021-11-03,,,Virginia,ACC,1
+368,166,Stewart Reese,Florida,IOL,2021-11-03,,,Florida,SEC,1
+369,252,Bo Bauer,Notre Dame,LB,2021-11-03,,,Indiana,FBS - Independent,1
+370,244,Dawand Jones,Ohio State,OT,2021-11-03,,,Ohio,Big Ten,1
+371,86,Christopher Allen,Alabama,LB,2021-11-03,,,Alabama,SEC,1
+372,11,Xavier Henderson,Michigan State,S,2021-11-03,,,Michigan,Big Ten,1
+373,121,Mitchell Agude,UCLA,EDGE,2021-11-03,,,California,Pac 12,1
+374,161,Keondre Coburn,Texas,DL,2021-11-03,,,Texas,Big 12,1
+375,371,Xavier Hutchinson,Iowa State,WR,2021-11-03,,,Iowa,Big 12,1
+376,144,Alontae Taylor,Tennessee,CB,2021-11-03,,,Tennessee,SEC,1
+377,243,Jalyn Armour-Davis,Alabama,CB,2021-11-03,,,Alabama,SEC,1
+378,245,Jestin Jacobs,Iowa,LB,2021-11-03,,,Iowa,Big Ten,1
+379,230,Alec Pierce,Cincinnati,WR,2021-11-03,,,Ohio,FBS - AAC,1
+380,250,Cam Hart,Notre Dame,CB,2021-11-03,,,Indiana,FBS - Independent,1
+381,153,Tyrese Robinson,Oklahoma,IOL,2021-11-03,,,Oklahoma,Big 12,1
+382,125,Rashad Wisdom,UTSA,S,2021-11-03,,,Texas,FBS - CUSA,1
+383,116,Nick Muse,South Carolina,TE,2021-11-03,,,South Carolina,SEC,1
+384,68,Cain Madden,Notre Dame,IOL,2021-11-03,,,Indiana,FBS - Independent,1
+385,224,James Cook,Georgia,RB,2021-11-03,,,Georgia,SEC,1
+386,300,Christian Watson,North Dakota State,WR,2021-11-03,,,North Dakota,FCS,1
+387,240,Chasen Hines,LSU,IOL,2021-11-03,,,Louisiana,SEC,1
+388,164,De'Jahn Warren,Jackson State,CB,2021-11-03,,,Mississippi,FCS,1
+389,97,Isaac Rex,BYU,TE,2021-11-03,,,Utah,FBS - Independent,1
+390,112,Max Borghi,Washington State,RB,2021-11-03,,,Washington,Pac 12,1
+391,135,Dylan Parham,Memphis,IOL,2021-11-03,,,Tennessee,FBS - AAC,1
+392,75,Ben Brown,Ole Miss,IOL,2021-11-03,,,Mississippi,SEC,1
+393,120,Isaiah Chambers,McNeese State,EDGE,2021-11-03,,,Louisiana,FCS,1
+394,123,Dominick Blaylock,Georgia,WR,2021-11-03,,,Georgia,SEC,1
+395,128,Jarrett Kingston,Washington State,IOL,2021-11-03,,,Washington,Pac 12,1
+396,135,Josh Thompson,Texas,CB,2021-11-03,,,Texas,Big 12,1
+397,129,D'Eriq King,Miami (FL),QB,2021-11-03,,,Florida,ACC,1
+398,138,Cade Hall,San Jose State,EDGE,2021-11-03,,,California,FBS - Mountain West,1
+399,95,Joey Blount,Virginia,S,2021-11-03,,,Virginia,ACC,1
+400,364,Storm Duck,North Carolina,CB,2021-11-03,,,North Carolina,ACC,1
+401,290,Mike Miranda,Penn State,IOL,2021-11-03,,,Pennsylvania,Big Ten,1
+402,146,Trajan Jeffcoat,Missouri,EDGE,2021-11-03,,,Missouri,SEC,1
+403,147,Kalon Barnes,Baylor,CB,2021-11-03,,,Texas,Big 12,1
+404,148,Avery Roberts,Oregon State,LB,2021-11-03,,,Oregon,Pac 12,1
+405,152,Dell Pettus,Troy,S,2021-11-03,,,Alabama,FBS - Sun Belt,1
+406,117,Tre Sterling,Oklahoma State,S,2021-11-03,,,Oklahoma,Big 12,1
+407,154,Connor Galvin,Baylor,OT,2021-11-03,,,Texas,Big 12,1
+408,156,Bo Melton,Rutgers,WR,2021-11-03,,,New Jersey,Big Ten,1
+409,59,Master Teague III,Ohio State,RB,2021-11-03,,,Ohio,Big Ten,1
+410,34,Kobie Whiteside,Missouri,DL,2021-11-03,,,Missouri,SEC,1
+411,168,Ben Petrula,Boston College,IOL,2021-11-03,,,Massachusetts,ACC,1
+412,242,Ja'Von Hicks,Cincinnati,S,2021-11-03,,,Ohio,FBS - AAC,1
+413,408,Todd Harris Jr.,LSU,S,2021-11-03,,,Louisiana,SEC,1
+414,179,Myles Jones,Texas A&M,CB,2021-11-03,,,Texas,SEC,1
+415,291,Chase Brown,Illinois,RB,2021-11-03,,,Illinois,Big Ten,1
+416,374,Joshua Williams,Fayetteville State,CB,2021-11-03,,,North Carolina,D2,1
+417,308,Randy Charlton,Mississippi State,EDGE,2021-11-03,,,Mississippi,SEC,1
+418,278,Decobie Durant,South Carolina State,CB,2021-11-03,,,South Carolina,FCS,1
+419,225,Chandler Jones,Louisville,CB,2021-11-03,,,Kentucky,ACC,1
+420,149,Deslin Alexandre,Pitt,DL,2021-11-03,,,Pennsylvania,ACC,1
+421,198,Jordan Wright,Kentucky,EDGE,2021-11-03,,,Kentucky,SEC,1
+422,210,Otito Ogbonnia,UCLA,DL,2021-11-03,,,California,Pac 12,1
+423,59,Brian Asamoah II,Oklahoma,LB,2021-11-03,,,Oklahoma,Big 12,1
+424,193,SirVocea Dennis,Pitt,LB,2021-11-03,,,Pennsylvania,ACC,1
+425,122,Brock Purdy,Iowa State,QB,2021-11-03,,,Iowa,Big 12,1
+426,229,Jalen McKenzie,USC,OT,2021-11-03,,,California,Pac 12,1
+427,207,DeMarcco Hellams,Alabama,S,2021-11-03,,,Alabama,SEC,1
+428,208,Elijah Cooks,Nevada,WR,2021-11-03,,,Nevada,FBS - Mountain West,1
+429,209,Jammie Robinson,Florida State,CB,2021-11-03,,,Florida,ACC,1
+430,178,Dorian Thompson-Robinson,UCLA,QB,2021-11-03,,,California,Pac 12,1
+431,260,Will Putnam,Clemson,IOL,2021-11-03,,,South Carolina,ACC,1
+432,240,Donovan Jennings,South Florida,OT,2021-11-03,,,Florida,FBS - AAC,1
+433,239,Pat Fields,Oklahoma,S,2021-11-03,,,Oklahoma,Big 12,1
+434,227,Jaylon Robinson,UCF,WR,2021-11-03,,,Florida,FBS - AAC,1
+435,220,John Ridgeway,Arkansas,DL,2021-11-03,,,Arkansas,SEC,1
+436,180,Jalen Virgil,Appalachian State,WR,2021-11-03,,,North Carolina,FBS - Sun Belt,1
+437,79,Kana'i Mauga,USC,LB,2021-11-03,,,California,Pac 12,1
+438,146,Yusuf Corker,Kentucky,S,2021-11-03,,,Kentucky,SEC,1
+439,139,Dallas Gant,Ohio State,LB,2021-11-03,,,Ohio,Big Ten,1
+440,123,Bralen Trahan,Louisville,S,2021-11-03,,,Kentucky,ACC,1
+441,136,Jake Hansen,Illinois,LB,2021-11-03,,,Illinois,Big Ten,1
+442,58,LaBryan Ray,Alabama,DL,2021-11-03,,,Alabama,SEC,1
+443,158,Bru McCoy,USC,WR,2021-11-03,,,California,Pac 12,1
+444,189,Noah Cain,Penn State,RB,2021-11-03,,,Pennsylvania,Big Ten,1
+445,154,D'Jordan Strong,Coastal Carolina,CB,2021-11-03,,,South Carolina,FCS,1
+446,156,Daniel Wright,Alabama,S,2021-11-03,,,Alabama,SEC,1
+447,159,Ifeanyi Maijeh,Rutgers,DL,2021-11-03,,,New Jersey,Big Ten,1
+448,182,Silas Kelly,Coastal Carolina,LB,2021-11-03,,,South Carolina,FCS,1
+449,168,Caden McDonald,San Diego State,LB,2021-11-03,,,California,FBS - Mountain West,1
+450,169,Diego Fagot,Navy,LB,2021-11-03,,,Maryland,FBS - AAC,1
+451,173,Carlton Martial,Troy,LB,2021-11-03,,,Alabama,FBS - Sun Belt,1
+452,174,Omar Speights,Oregon State,LB,2021-11-03,,,Oregon,Pac 12,1
+453,177,Kadofi Wright,Buffalo,LB,2021-11-03,,,New York,FBS - MAC,1
+454,86,Braden Galloway,Clemson,TE,2021-11-03,,,South Carolina,ACC,1
+455,181,Hayes Maples,Southern Miss,LB,2021-11-03,,,Mississippi,FBS - CUSA,1
+456,184,Cam'Ron Harris,Miami (FL),RB,2021-11-03,,,Florida,ACC,1
+457,190,Tyler Grubbs,Louisiana Tech,LB,2021-11-03,,,Louisiana,FBS - CUSA,1
+458,192,Lyn-J Dixon,Clemson,RB,2021-11-03,,,South Carolina,ACC,1
+459,194,Darius Muasau,Hawaii,LB,2021-11-03,,,Hawaii,FBS - Mountain West,1
+460,195,Malaesala Aumavae-Laulu,Oregon,IOL,2021-11-03,,,Oregon,Pac 12,1
+461,198,Bumper Pool,Arkansas,LB,2021-11-03,,,Arkansas,SEC,1
+462,199,Nolan Turner,Clemson,S,2021-11-03,,,South Carolina,ACC,1
+463,201,D.J. Davidson,Arizona State,DL,2021-11-03,,,Arizona,Pac 12,1
+464,39,Cameron Goode,California,LB,2021-11-03,,,California,Pac 12,1
+465,203,Brandon Martin,Ball State,LB,2021-11-03,,,Indiana,FBS - MAC,1
+466,205,Troy Brown,Central Michigan,LB,2021-11-03,,,Michigan,FBS - MAC,1
+467,206,Isaiah Moore,NC State,LB,2021-11-03,,,North Carolina,ACC,1
+468,213,Caleb Johnson,UCLA,LB,2021-11-03,,,California,Pac 12,1
+469,214,Nick Jackson,Virginia,LB,2021-11-03,,,Virginia,ACC,1
+470,216,Chris Steele,USC,CB,2021-11-03,,,California,Pac 12,1
+471,217,Justin Wright,Tulsa,LB,2021-11-03,,,Oklahoma,FBS - AAC,1
+472,218,James Patterson,Buffalo,LB,2021-11-03,,,New York,FBS - MAC,1
+473,220,D'Marco Jackson,Appalachian State,LB,2021-11-03,,,North Carolina,FBS - Sun Belt,1
+474,222,Trevor Harmanson,UTSA,LB,2021-11-03,,,Texas,FBS - CUSA,1
+475,223,Jacob Copeland,Florida,WR,2021-11-03,,,Florida,SEC,1
+476,225,Tre Swilling,Georgia Tech,CB,2021-11-03,,,Georgia,ACC,1
+477,95,Peyton Hendershot,Indiana,TE,2021-11-03,,,Indiana,Big Ten,1
+478,230,Jyaire Shorter,North Texas,WR,2021-11-03,,,Texas,FBS - CUSA,1
+479,231,Corey Gaynor,Miami (FL),IOL,2021-11-03,,,Florida,ACC,1
+480,234,Trey Palmer,LSU,WR,2021-11-03,,,Louisiana,SEC,1
+481,195,Trae Barry,Jacksonville State,TE,2021-11-03,,,Alabama,FCS,1
+482,237,Nick Ford,Utah,IOL,2021-11-03,,,Utah,Pac 12,1
+483,238,Dee Wiggins,Miami (FL),WR,2021-11-03,,,Florida,ACC,1
+484,165,Paul Grattan,UCLA,IOL,2021-11-03,,,California,Pac 12,1
+485,307,Jequez Ezzard,Sam Houston State,WR,2021-11-03,,,Texas,FCS,1
+486,253,Xavier Williams,Alabama,WR,2021-11-03,,,Alabama,SEC,1
+487,244,Dylan Wonnum,South Carolina,OT,2021-11-03,,,South Carolina,SEC,1
+488,179,Al Blades Jr.,Miami (FL),CB,2021-11-03,,,Florida,ACC,1
+489,247,Cole Schneider,UCF,IOL,2021-11-03,,,Florida,FBS - AAC,1
+490,250,Nesta Jade Silvera,Miami (FL),DL,2021-11-03,,,Florida,ACC,1
+491,251,Vincent Gray,Michigan,CB,2021-11-03,,,Michigan,Big Ten,1
+492,252,Tariqious Tisdale,Ole Miss,DL,2021-11-03,,,Mississippi,SEC,1
+493,255,Nick Figueroa,USC,EDGE,2021-11-03,,,California,Pac 12,1
+494,130,Dishon McNary,Central Michigan,CB,2021-11-03,,,Michigan,FBS - MAC,1
+495,137,Trace Ford,Oklahoma State,EDGE,2021-11-03,,,Oklahoma,Big 12,1
+496,142,K.J. Henry,Clemson,EDGE,2021-11-03,,,South Carolina,ACC,1
+497,146,Drew Seers,Lindenwood,LB,2021-11-03,,,Missouri,D2,1
+498,149,Malik Cunningham,Louisville,QB,2021-11-03,,,Kentucky,ACC,1
+499,156,Jack Jones,Arizona State,CB,2021-11-03,,,Arizona,Pac 12,1
+500,160,Durrell Johnson,Liberty,EDGE,2021-11-03,,,Virginia,FCS,1
+501,163,Aaron Hansford,Texas A&M,LB,2021-11-03,,,Texas,SEC,1
+502,147,Adisa Isaac,Penn State,DL,2021-11-03,,,Pennsylvania,Big Ten,1
+503,303,Marcel Brooks,TCU,S,2021-11-03,,,Texas,Big 12,1
+504,182,Woodi Washington,Oklahoma,CB,2021-11-03,,,Oklahoma,Big 12,1
+505,304,Tyler Badie,Missouri,RB,2021-11-03,,,Missouri,SEC,1
+506,184,Darnell Jefferies,Clemson,DL,2021-11-03,,,South Carolina,ACC,1
+507,185,David Ugwoegbu,Oklahoma,LB,2021-11-03,,,Oklahoma,Big 12,1
+508,60,Reed Blankenship,Middle Tennessee State,S,2021-11-03,,,Tennessee,FBS - CUSA,1
+509,20,Ty Chandler,Tennessee,RB,2021-11-03,,,Tennessee,SEC,1
+510,199,Ali Fayad,Western Michigan,LB,2021-11-03,,,Michigan,FBS - MAC,1
+511,242,Aubrey Solomon,Tennessee,DL,2021-11-03,,,Tennessee,SEC,1
+512,243,Austin Allen,Nebraska,TE,2021-11-03,,,Nebraska,Big Ten,1
+513,175,Austin Deculus,LSU,OT,2021-11-03,,,Louisiana,SEC,1
+514,219,Baylor Cupp,Texas A&M,TE,2021-11-03,,,Texas,SEC,1
+515,209,Big Kat Bryant,Auburn,EDGE,2021-11-03,,,Alabama,SEC,1
+516,277,Caleb Jones,Indiana,OT,2021-11-03,,,Indiana,Big Ten,1
+517,288,Changa Hodge,Virginia Tech,WR,2021-11-03,,,Virginia,ACC,1
+518,197,Chase Allen,Iowa State,TE,2021-11-03,,,Iowa,Big 12,1
+519,292,Chase Garbers,California,QB,2021-11-03,,,California,Pac 12,1
+520,299,Chris Turner,Missouri,EDGE,2021-11-03,,,Missouri,SEC,1
+521,161,Christian Tutt,Auburn,CB,2021-11-03,,,Alabama,SEC,1
+522,311,Cory Trice,Purdue,S,2021-11-03,,,Indiana,Big Ten,1
+523,314,D'vonte Price,Florida International,RB,2021-11-03,,,Florida,FBS - CUSA,1
+524,337,Derrick Deese Jr.,San Jose State,TE,2021-11-03,,,California,FBS - Mountain West,1
+525,47,Dimitri Moore,Vanderbilt,LB,2021-11-03,,,Tennessee,SEC,1
+526,217,Dom Peterson,Nevada,DL,2021-11-03,,,Nevada,FBS - Mountain West,1
+527,183,Dustin Crum,Kent State,QB,2021-11-03,,,Ohio,FBS - MAC,1
+528,96,Glen Logan,LSU,DL,2021-11-03,,,Louisiana,SEC,1
+529,193,Isaac Slade-Matautia,Oregon,LB,2021-11-03,,,Oregon,Pac 12,1
+530,384,JaTarvious Whitlow,Auburn,RB,2021-11-03,,,Alabama,SEC,1
+531,387,Jack Wohlabaugh,Duke,IOL,2021-11-03,,,North Carolina,ACC,1
+532,220,John Emery Jr.,LSU,RB,2021-11-03,,,Louisiana,SEC,1
+533,428,Johnny Johnson III,Oregon,WR,2021-11-03,,,Oregon,Pac 12,1
+534,167,Jordan Reid,Michigan State,IOL,2021-11-03,,,Michigan,Big Ten,1
+535,176,Josh Sills,Oklahoma State,IOL,2021-11-03,,,Oklahoma,Big 12,1
+536,440,Joshua Ezeudu,North Carolina,IOL,2021-11-03,,,North Carolina,ACC,1
+537,445,K.D. Nixon,Colorado,WR,2021-11-03,,,Colorado,Pac 12,1
+538,32,Keaontay Ingram,Texas,RB,2021-11-03,,,Texas,Big 12,1
+539,451,Kearis Jackson,Georgia,WR,2021-11-03,,,Georgia,SEC,1
+540,187,Kobe Jones,Ole Miss,DL,2021-11-03,,,Mississippi,SEC,1
+541,188,Lakia Henry,Ole Miss,LB,2021-11-03,,,Mississippi,SEC,1
+542,465,Leonard Taylor,Cincinnati,TE,2021-11-03,,,Ohio,FBS - AAC,1
+543,170,Marcelino Ball,Indiana,CB,2021-11-03,,,Indiana,Big Ten,1
+544,478,Mase Funa,Oregon,LB,2021-11-03,,,Oregon,Pac 12,1
+545,480,Matt Allen,Michigan State,IOL,2021-11-03,,,Michigan,Big Ten,1
+546,483,Max Duggan,TCU,QB,2021-11-03,,,Texas,Big 12,1
+547,215,Michael Penix Jr.,Indiana,QB,2021-11-03,,,Indiana,Big Ten,1
+548,488,Michael Woods II,Oklahoma,WR,2021-11-03,,,Oklahoma,Big 12,1
+549,96,Nykeim Johnson,Syracuse,WR,2021-11-03,,,New York,ACC,1
+550,507,Nyles Pinckney,Minnesota,DL,2021-11-03,,,Minnesota,Big Ten,1
+551,56,Palaie Gaoteote IV,Ohio State,LB,2021-11-03,,,Ohio,Big Ten,1
+552,71,Quentin Lake,UCLA,S,2021-11-03,,,California,Pac 12,1
+553,519,R.J. Roderick,South Carolina,S,2021-11-03,,,South Carolina,SEC,1
+554,522,Raleigh Texada,Baylor,CB,2021-11-03,,,Texas,Big 12,1
+555,527,Rodrigues Clark,Memphis,RB,2021-11-03,,,Tennessee,FBS - AAC,1
+556,528,Roger Cray,Western Kentucky,CB,2021-11-03,,,Kentucky,FBS - CUSA,1
+557,196,Sean Clifford,Penn State,QB,2021-11-03,,,Pennsylvania,Big Ten,1
+558,538,Shane Lee,Alabama,LB,2021-11-03,,,Alabama,SEC,1
+559,16,T.J. Carter,Memphis,CB,2021-11-03,,,Tennessee,FBS - AAC,1
+560,69,Taulia Tagovailoa,Maryland,QB,2021-11-03,,,Maryland,Big Ten,1
+561,195,Taylor Riggins,Buffalo,EDGE,2021-11-03,,,New York,FBS - MAC,1
+562,568,Trey Knox,Arkansas,WR,2021-11-03,,,Arkansas,SEC,1
+563,15,Tyreke Johnson,Ohio State,CB,2021-11-03,,,Ohio,Big Ten,1
+564,173,Tyrone Truesdell,Auburn,DL,2021-11-03,,,Alabama,SEC,1
+565,38,Zach McCloud,Miami (FL),LB,2021-11-03,,,Florida,ACC,1
+566,185,Zaire Mitchell,Notre Dame,TE,2021-11-03,,,Indiana,FBS - Independent,1

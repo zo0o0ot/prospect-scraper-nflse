@@ -1,0 +1,848 @@
+Rank,Peak,PlayerName,School,Position,RankingDateString,Projection,ProjectedTeam,State,Conference,ProjectedPoints
+1,1,Travis Hunter,Colorado,CB,2024-05-19,9,MINNESOTA VIKINGS,Colorado,Big 12,35
+2,2,James Pearce Jr.,Tennessee,EDGE,2024-05-19,1,CAROLINA PANTHERS,Tennessee,SEC,35
+3,3,Will Johnson,Michigan,CB,2024-05-19,,,Michigan,Big Ten,35
+4,4,Carson Beck,Georgia,QB,2024-05-19,5,TENNESSEE TITANS,Georgia,SEC,35
+5,5,Benjamin Morrison,Notre Dame,CB,2024-05-19,12,INDIANAPOLIS COLTS,Indiana,FBS - Independent,35
+6,4,Luther Burden,Missouri,WR,2024-05-19,10,NEW ORLEANS SAINTS,Missouri,SEC,35
+7,7,Will Campbell,LSU,OT,2024-05-19,2,NEW ENGLAND PATRIOTS,Louisiana,SEC,35
+8,5,Kelvin Banks,Texas,OT,2024-05-19,3,DENVER BRONCOS,Texas,SEC,35
+9,9,Mason Graham,Michigan,DL,2024-05-19,8,ARIZONA CARDINALS,Michigan,Big Ten,35
+10,2,Shedeur Sanders,Colorado,QB,2024-05-19,6,NEW YORK GIANTS,Colorado,Big 12,35
+11,6,Harold Perkins,LSU,LB,2024-05-19,,,Louisiana,SEC,30
+12,8,Tetairoa McMillan,Arizona,WR,2024-05-19,14,PITTSBURGH STEELERS,Arizona,Big 12,30
+13,3,Abdul Carter,Penn State,EDGE,2024-05-19,4,WASHINGTON COMMANDERS,Pennsylvania,Big Ten,30
+14,2,Emeka Egbuka,Ohio State,WR,2024-05-19,13,TAMPA BAY BUCCANEERS,Ohio,Big Ten,30
+15,15,Deone Walker,Kentucky,DL,2024-05-19,17,CLEVELAND BROWNS,Kentucky,SEC,30
+16,16,Malaki Starks,Georgia,S,2024-05-19,,,Georgia,SEC,30
+17,1,Denzel Burke,Ohio State,CB,2024-05-19,21,ATLANTA FALCONS,Ohio,Big Ten,30
+18,1,Quinn Ewers,Texas,QB,2024-05-19,11,SEATTLE SEAHAWKS,Texas,SEC,30
+19,15,Colston Loveland,Michigan,TE,2024-05-19,22,MIAMI DOLPHINS,Michigan,Big Ten,30
+20,3,Mykel Williams,Georgia,DL,2024-05-19,,,Georgia,SEC,30
+21,21,Nic Scourton,Texas A&M,EDGE,2024-05-19,15,LOS ANGELES CHARGERS,Texas,SEC,30
+22,9,Jack Sawyer,Ohio State,EDGE,2024-05-19,,,Ohio,Big Ten,30
+23,2,J.T. Tuimoloau,Ohio State,EDGE,2024-05-19,25,PHILADELPHIA EAGLES,Ohio,Big Ten,30
+24,16,Emery Jones Jr.,LSU,OT,2024-05-19,19,NEW YORK JETS,Louisiana,SEC,30
+25,18,Quinshon Judkins,Ohio State,RB,2024-05-19,28,CINCINNATI BENGALS,Ohio,Big Ten,30
+26,17,Patrick Payton,Florida State,EDGE,2024-05-19,,,Florida,ACC,25
+27,14,Evan Stewart,Oregon,WR,2024-05-19,,,Oregon,Big Ten,25
+28,28,Tacario Davis,Arizona,CB,2024-05-19,16,JACKSONVILLE JAGUARS,Arizona,Big 12,25
+29,26,Princely Umanmielen,Ole Miss,DL,2024-05-19,,,Mississippi,SEC,25
+30,11,Walter Nolen,Ole Miss,DL,2024-05-19,,,Mississippi,SEC,25
+31,14,Tyleik Williams,Ohio State,DL,2024-05-19,24,HOUSTON TEXANS,Ohio,Big Ten,25
+32,16,Tyler Booker,Alabama,OT,2024-05-19,30,BALTIMORE RAVENS,Alabama,SEC,25
+33,7,Jalen Milroe,Alabama,QB,2024-05-19,,,Alabama,SEC,25
+34,24,Isaiah Bond,Texas,WR,2024-05-19,,,Texas,SEC,25
+35,32,Ollie Gordon II,Oklahoma State,RB,2024-05-19,,,Oklahoma,Big 12,25
+36,21,Kenneth Grant,Michigan,DL,2024-05-19,32,KANSAS CITY CHIEFS,Michigan,Big Ten,20
+37,13,Barrett Carter,Clemson,LB,2024-05-19,,,South Carolina,ACC,20
+38,23,Landon Jackson,Arkansas,DL,2024-05-19,,,Arkansas,SEC,20
+39,39,Jabbar Muhammad,Oregon,CB,2024-05-19,,,Oregon,Big Ten,20
+40,40,Jonah Savaiinaea,Arizona,IOL,2024-05-19,,,Arizona,Big 12,20
+41,38,Omarion Hampton,North Carolina,RB,2024-05-19,26,DALLAS COWBOYS,North Carolina,ACC,20
+42,1,Cameron Ward,Miami (FL),QB,2024-05-19,,,Florida,ACC,20
+43,31,Dani Dennis-Sutton,Penn State,DL,2024-05-19,,,Pennsylvania,Big Ten,20
+44,22,TreVeyon Henderson,Ohio State,RB,2024-05-19,,,Ohio,Big Ten,20
+45,39,Xavier Watts,Notre Dame,S,2024-05-19,,,Indiana,FBS - Independent,20
+46,29,Tre Harris,Ole Miss,WR,2024-05-19,20,CHICAGO BEARS,Mississippi,SEC,20
+47,37,Howard Cross III,Notre Dame,DL,2024-05-19,,,Indiana,FBS - Independent,20
+48,47,Jaxson Dart,Ole Miss,QB,2024-05-19,,,Mississippi,SEC,20
+49,45,Ashton Jeanty,Boise State,RB,2024-05-19,,,Idaho,FBS - Mountain West,20
+50,49,Earnest Greene,Georgia,IOL,2024-05-19,,,Georgia,SEC,20
+51,32,Dontay Corleone,Cincinnati,DL,2024-05-19,,,Ohio,Big 12,20
+52,51,Ashton Gillotte,Louisville,EDGE,2024-05-19,,,Kentucky,ACC,20
+53,48,Blake Miller,Clemson,OT,2024-05-19,31,SAN FRANCISCO 49ERS,South Carolina,ACC,20
+54,47,Luke Lachey,Iowa,TE,2024-05-19,,,Iowa,Big Ten,20
+55,34,Tory Horton,Colorado State,WR,2024-05-19,,,Colorado,FBS - Mountain West,20
+56,56,Xavier Nwankpa,Iowa,S,2024-05-19,,,Iowa,Big Ten,20
+57,24,Danny Stutsman,Oklahoma,LB,2024-05-19,,,Oklahoma,SEC,20
+58,18,Bear Alexander,USC,DL,2024-05-19,18,LOS ANGELES RAMS,California,Big Ten,20
+59,27,Josh Conerly Jr.,Oregon,OT,2024-05-19,,,Oregon,Big Ten,20
+60,14,Tate Ratledge,Georgia,IOL,2024-05-19,,,Georgia,SEC,15
+61,61,Kevin Winston Jr.,Penn State,S,2024-05-19,,,Pennsylvania,Big Ten,15
+62,16,Donovan Jackson,Ohio State,IOL,2024-05-19,27,BUFFALO BILLS,Ohio,Big Ten,15
+63,12,Drew Allar,Penn State,QB,2024-05-19,,,Pennsylvania,Big Ten,15
+64,28,Shemar Turner,Texas A&M,DL,2024-05-19,,,Texas,SEC,15
+65,61,Wyatt Milum,West Virginia,OT,2024-05-19,,,West Virginia,Big 12,15
+66,52,Smael Mondon Jr.,Georgia,LB,2024-05-19,,,Georgia,SEC,15
+67,25,Rod Moore,Michigan,S,2024-05-19,,,Michigan,Big Ten,15
+68,39,Clay Webb,Jacksonville State,IOL,2024-05-19,,,Alabama,FBS - CUSA,15
+69,1,Malachi Moore,Alabama,S,2024-05-19,,,Alabama,SEC,15
+70,70,Sonny Styles,Ohio State,S,2024-05-19,,,Ohio,Big Ten,15
+71,41,Nazir Stackhouse,Georgia,DL,2024-05-19,,,Georgia,SEC,10
+72,63,Riley Leonard,Notre Dame,QB,2024-05-19,,,Indiana,FBS - Independent,10
+73,71,Jamon Dumas-Johnson,Kentucky,LB,2024-05-19,,,Kentucky,SEC,10
+74,69,Parker Brailsford,Alabama,IOL,2024-05-19,,,Alabama,SEC,10
+75,29,Joshua Gray,Oregon State,IOL,2024-05-19,,,Oregon,Pac 12,10
+76,71,Keon Sabb,Michigan,S,2024-05-19,,,Michigan,Big Ten,10
+77,77,Ajani Cornelius,Oregon,IOL,2024-05-19,,,Oregon,Big Ten,10
+78,22,Oscar Delp,Georgia,TE,2024-05-19,,,Georgia,SEC,10
+79,4,Bryson Nesbit,North Carolina,TE,2024-05-19,,,North Carolina,ACC,10
+80,47,Josh Simmons,Ohio State,OT,2024-05-19,,,Ohio,Big Ten,10
+81,76,R.J. Oben,Notre Dame,EDGE,2024-05-19,,,Indiana,FBS - Independent,10
+82,3,Jason Henderson,Old Dominion,LB,2024-05-19,,,Virginia,FBS - CUSA,10
+83,83,Jason Marshall Jr.,Florida,CB,2024-05-19,23,GREEN BAY PACKERS,Florida,SEC,10
+84,55,Collin Oliver,Oklahoma State,EDGE,2024-05-19,,,Oklahoma,Big 12,10
+85,79,Cobee Bryant,Kansas,CB,2024-05-19,,,Kansas,Big 12,10
+86,83,Antwane Wells Jr.,Ole Miss,WR,2024-05-19,,,Mississippi,SEC,10
+87,2,Sebastian Castro,Iowa,S,2024-05-19,,,Iowa,Big Ten,10
+88,82,Dasan McCullough,Oklahoma,EDGE,2024-05-19,,,Oklahoma,SEC,10
+89,46,Conner Weigman,Texas A&M,QB,2024-05-19,,,Texas,SEC,10
+90,27,Davison Igbinosun,Ohio State,CB,2024-05-19,,,Ohio,Big Ten,10
+91,81,Mitchell Evans,Notre Dame,TE,2024-05-19,,,Indiana,FBS - Independent,10
+92,73,Andrew Mukuba,Texas,S,2024-05-19,,,Texas,SEC,10
+93,90,Nick Emmanwori,South Carolina,CB,2024-05-19,,,South Carolina,SEC,10
+94,90,Tez Johnson,Oregon,WR,2024-05-19,,,Oregon,Big Ten,10
+95,93,Nick Singleton,Penn State,RB,2024-05-19,,,Pennsylvania,Big Ten,10
+96,96,T.J. Sanders,South Carolina,DL,2024-05-19,,,South Carolina,SEC,10
+97,92,Jeremiah Alexander,Alabama,EDGE,2024-05-19,,,Alabama,SEC,10
+98,77,Jalon Walker,Georgia,LB,2024-05-19,,,Georgia,SEC,10
+99,97,David Bailey,Stanford,EDGE,2024-05-19,,,California,ACC,10
+100,96,Riley Mahlman,Wisconsin,OT,2024-05-19,,,Wisconsin,Big Ten,10
+101,78,Jake Briningstool,Clemson,TE,2024-05-19,,,South Carolina,ACC,8
+102,57,Denver Harris,LSU,CB,2024-05-19,,,Louisiana,SEC,8
+103,101,Thor Griffith,Louisville,DL,2024-05-19,,,Kentucky,ACC,8
+104,6,Donovan Edwards,Michigan,RB,2024-05-19,,,Michigan,Big Ten,8
+105,105,Gentry Williams,Oklahoma,CB,2024-05-19,,,Oklahoma,SEC,8
+106,5,Anthony Belton,NC State,OT,2024-05-19,,,North Carolina,ACC,8
+107,78,Raheim Sanders,South Carolina,RB,2024-05-19,,,South Carolina,SEC,8
+108,104,D.J. Campbell,Texas,IOL,2024-05-19,,,Texas,SEC,8
+109,83,Domani Jackson,Alabama,CB,2024-05-19,,,Alabama,SEC,8
+110,108,Billy Bowman,Oklahoma,CB,2024-05-19,,,Oklahoma,SEC,8
+111,88,Zach Rice,North Carolina,OT,2024-05-19,,,North Carolina,ACC,8
+112,86,Brant Kuithe,Utah,TE,2024-05-19,,,Utah,Big 12,8
+113,64,Jordan Hancock,Ohio State,CB,2024-05-19,,,Ohio,Big Ten,8
+114,110,Caden Prieskorn,Ole Miss,TE,2024-05-19,,,Mississippi,SEC,8
+115,75,Daylen Everette,Georgia,CB,2024-05-19,,,Georgia,SEC,8
+116,116,Damien Martinez,Oregon State,RB,2024-05-19,,,Oregon,Pac 12,8
+117,117,Elic Ayomanor,Stanford,WR,2024-05-19,,,California,ACC,8
+118,88,Kaimon Rucker,North Carolina,DL,2024-05-19,29,DETROIT LIONS,North Carolina,ACC,8
+119,105,Trevor Etienne,Georgia,RB,2024-05-19,,,Georgia,SEC,8
+120,89,Barion Brown,Kentucky,WR,2024-05-19,,,Kentucky,SEC,8
+121,113,Jonah Monheim,USC,OT,2024-05-19,,,California,Big Ten,7
+122,113,Deion Burks,Oklahoma,WR,2024-05-19,,,Oklahoma,SEC,7
+123,92,Derrick Moore,Michigan,DL,2024-05-19,,,Michigan,Big Ten,7
+124,117,Trey Moore,Texas,EDGE,2024-05-19,,,Texas,SEC,7
+125,38,Jay Higgins,Iowa,LB,2024-05-19,,,Iowa,Big Ten,7
+126,81,Devin Neal,Kansas,RB,2024-05-19,,,Kansas,Big 12,7
+127,103,Davin Vann,NC State,DL,2024-05-19,,,North Carolina,ACC,7
+128,95,Antonio Williams,Clemson,WR,2024-05-19,,,South Carolina,ACC,7
+129,100,Drew Shelton,Penn State,OT,2024-05-19,,,Pennsylvania,Big Ten,7
+130,122,Alfred Collins,Texas,DL,2024-05-19,,,Texas,SEC,7
+131,116,Maxwell Hairston,Kentucky,CB,2024-05-19,,,Kentucky,SEC,7
+132,43,Rylie Mills,Notre Dame,DL,2024-05-19,,,Indiana,FBS - Independent,7
+133,5,Quincy Riley,Louisville,CB,2024-05-19,,,Kentucky,ACC,7
+134,102,Shemar James,Florida,LB,2024-05-19,,,Florida,SEC,7
+135,103,Cam Miller,Penn State,CB,2024-05-19,,,Pennsylvania,Big Ten,7
+136,101,Tyler Baron,Louisville,EDGE,2024-05-19,,,Kentucky,ACC,7
+137,21,J.Michael Sturdivant,UCLA,WR,2024-05-19,,,California,Big Ten,7
+138,131,John Campbell Jr.,Tennessee,OT,2024-05-19,,,Tennessee,SEC,7
+139,132,Germie Bernard,Alabama,WR,2024-05-19,,,Alabama,SEC,7
+140,108,Jacob Parrish,Kansas State,CB,2024-05-19,,,Kansas,Big 12,7
+141,110,Dane Key,Kentucky,WR,2024-05-19,,,Kentucky,SEC,7
+142,140,Ethan Burke,Texas,EDGE,2024-05-19,,,Texas,SEC,7
+143,112,Jacob Sexton,Oklahoma,OT,2024-05-19,,,Oklahoma,SEC,7
+144,116,Mansoor Delane,Virginia Tech,CB,2024-05-19,,,Virginia,ACC,7
+145,140,Matthew Golden,Texas,WR,2024-05-19,,,Texas,SEC,7
+146,137,Jaheim Oatis,Alabama,DL,2024-05-19,,,Alabama,SEC,7
+147,116,Reuben Fatheree II,Texas A&M,OT,2024-05-19,,,Texas,SEC,7
+148,1,Jahdae Barron,Texas,CB,2024-05-19,,,Texas,SEC,7
+149,127,Jaydn Ott,California,RB,2024-05-19,,,California,ACC,7
+150,141,Will Lee III,Texas A&M,CB,2024-05-19,,,Texas,SEC,7
+151,84,Cade Klubnik,Clemson,QB,2024-05-19,,,South Carolina,ACC,6
+152,105,Bryce Foster,Texas A&M,IOL,2024-05-19,,,Texas,SEC,6
+153,1,Jasheen Davis,Wake Forest,EDGE,2024-05-19,,,North Carolina,ACC,6
+154,36,Colbie Young,Georgia,WR,2024-05-19,,,Georgia,SEC,6
+155,145,Shilo Sanders,Colorado,S,2024-05-19,,,Colorado,Big 12,6
+156,90,Jack Nelson,Wisconsin,OT,2024-05-19,,,Wisconsin,Big Ten,6
+157,130,Marques Cox,Kentucky,OT,2024-05-19,,,Kentucky,SEC,6
+158,35,Benjamin Yurosek,Stanford,TE,2024-05-19,,,California,ACC,6
+159,110,Lathan Ransom,Ohio State,S,2024-05-19,,,Ohio,Big Ten,6
+160,40,Moose Muhammad III,Texas A&M,WR,2024-05-19,,,Texas,SEC,6
+161,140,Aaron Graves,Iowa,DL,2024-05-19,,,Iowa,Big Ten,6
+162,37,Tim Smith,Alabama,DL,2024-05-19,,,Alabama,SEC,6
+163,125,Bryce Anderson,Texas A&M,S,2024-05-19,,,Texas,SEC,6
+164,163,Fernando Carmona,Arkansas,OT,2024-05-19,,,Arkansas,SEC,6
+165,146,Lander Barton,Utah,LB,2024-05-19,,,Utah,Big 12,6
+166,147,Jonathan Mendoza,Yale,OT,2024-05-19,,,Connecticut,FCS,6
+167,41,J.J. Weaver,Kentucky,EDGE,2024-05-19,,,Kentucky,SEC,6
+168,149,Akheem Mesidor,Miami (FL),DL,2024-05-19,,,Florida,ACC,6
+169,150,J.Q. Hardaway,Kentucky,CB,2024-05-19,,,Kentucky,SEC,6
+170,107,Trey Zuhn III,Texas A&M,OT,2024-05-19,,,Texas,SEC,6
+171,151,John Pius,Wisconsin,EDGE,2024-05-19,,,Wisconsin,Big Ten,6
+172,154,Kamari Ramsey,USC,S,2024-05-19,,,California,Big Ten,6
+173,27,Ricky White,UNLV,WR,2024-05-19,,,Nevada,FBS - Mountain West,6
+174,130,Fentrell Cypress,Florida State,CB,2024-05-19,,,Florida,ACC,6
+175,156,Josaiah Stewart,Michigan,EDGE,2024-05-19,,,Michigan,Big Ten,6
+176,158,Major Burns,LSU,S,2024-05-19,,,Louisiana,SEC,6
+177,159,R.J. Maryland,SMU,TE,2024-05-19,,,Texas,ACC,6
+178,18,Zy Alexander,LSU,CB,2024-05-19,,,Louisiana,SEC,6
+179,141,Jalen Travis,Princeton,OT,2024-05-19,,,New Jersey,FCS,6
+180,2,Aubrey Burks,West Virginia,S,2024-05-19,,,West Virginia,Big 12,6
+181,109,Jacoby Mathews,Texas A&M,S,2024-05-19,,,Texas,SEC,5
+182,164,Harold Fannin Jr.,Bowling Green,TE,2024-05-19,,,Ohio,FBS - MAC,5
+183,165,Adam Randall,Clemson,WR,2024-05-19,,,South Carolina,ACC,5
+184,140,Sean Martin,West Virginia,DL,2024-05-19,,,West Virginia,Big 12,5
+185,32,Mason Taylor,LSU,TE,2024-05-19,,,Louisiana,SEC,5
+186,168,Justus Ross-Simmons,Colorado State,WR,2024-05-19,,,Colorado,FBS - Mountain West,5
+187,170,Kyren Lacy,LSU,WR,2024-05-19,,,Louisiana,SEC,5
+188,171,Xavian Sorey Jr.,Arkansas,LB,2024-05-19,,,Arkansas,SEC,5
+189,114,Jeremiah Hunter,Washington,WR,2024-05-19,,,Washington,Big Ten,5
+190,173,C.J. Dippre,Alabama,TE,2024-05-19,,,Alabama,SEC,5
+191,174,Xavier Guillory,Arizona State,WR,2024-05-19,,,Arizona,Big 12,5
+192,36,Bru McCoy,Tennessee,WR,2024-05-19,,,Tennessee,SEC,5
+193,104,Steve Linton,Texas Tech,EDGE,2024-05-19,,,Texas,Big 12,5
+194,37,Ben Bywater,BYU,LB,2024-05-19,,,Utah,Big 12,5
+195,59,Noah Thomas,Texas A&M,WR,2024-05-19,,,Texas,SEC,5
+196,155,Azareye'h Thomas,Florida State,CB,2024-05-19,,,Florida,ACC,5
+197,196,Power Echols,North Carolina,LB,2024-05-19,,,North Carolina,ACC,5
+198,185,Ricardo Hallman,Wisconsin,CB,2024-05-19,,,Wisconsin,Big Ten,5
+199,23,Beaux Collins,Clemson,WR,2024-05-19,,,South Carolina,ACC,5
+200,33,De'Corian Clark,UTSA,WR,2024-05-19,,,Texas,FBS - AAC,5
+201,110,Malik Spencer,Michigan State,S,2024-05-19,,,Michigan,Big Ten,5
+202,96,Marvin Jones Jr.,Florida State,EDGE,2024-05-19,,,Florida,ACC,5
+203,115,C.J. Daniels,LSU,WR,2024-05-19,,,Louisiana,SEC,5
+204,1,Javontez Spraggins,Tennessee,IOL,2024-05-19,,,Tennessee,SEC,5
+205,202,Malachi Lawrence,UCF,EDGE,2024-05-19,,,Florida,Big 12,5
+206,31,Will Sheppard,Colorado,WR,2024-05-19,,,Colorado,Big 12,5
+207,76,Nash Hutmacher,Nebraska,DL,2024-05-19,,,Nebraska,Big Ten,5
+208,1,Mario Williams,Tulane,WR,2024-05-19,,,Louisiana,FBS - AAC,5
+209,99,Joshua Farmer,Florida State,DL,2024-05-19,,,Florida,ACC,5
+210,156,Fadil Diggs,Syracuse,EDGE,2024-05-19,,,New York,ACC,5
+211,86,Jalon Daniels,Kansas,QB,2024-05-19,,,Kansas,Big 12,5
+212,120,Kaleb Johnson,Iowa,RB,2024-05-19,,,Iowa,Big Ten,5
+213,121,Gavin Bartholomew,Pitt,TE,2024-05-19,,,Pennsylvania,ACC,5
+214,131,Tyreem Powell,Rutgers,LB,2024-05-19,,,New Jersey,Big Ten,5
+215,124,Roman Hemby,Maryland,RB,2024-05-19,,,Maryland,Big Ten,5
+216,197,Jack Kiser,Notre Dame,LB,2024-05-19,,,Indiana,FBS - Independent,5
+217,127,Grayson McCall,NC State,QB,2024-05-19,,,North Carolina,ACC,5
+218,152,Xavier Truss,Georgia,IOL,2024-05-19,,,Georgia,SEC,5
+219,130,Ty Hamilton,Ohio State,DL,2024-05-19,,,Ohio,Big Ten,5
+220,203,Andrew Armstrong,Arkansas,WR,2024-05-19,,,Arkansas,SEC,5
+221,202,Turner Corcoran,Nebraska,OT,2024-05-19,,,Nebraska,Big Ten,5
+222,18,Jamaree Caldwell,Oregon,DL,2024-05-19,,,Oregon,Big Ten,5
+223,1,Zion Nelson,Miami (FL),OT,2024-05-19,,,Florida,ACC,5
+224,4,Kenny Gallop Jr.,Howard,S,2024-05-19,,,Washington DC,FCS,5
+225,20,Antwaun Powell-Ryland,Virginia Tech,EDGE,2024-05-19,,,Virginia,ACC,5
+226,26,Tristan Leigh,Clemson,OT,2024-05-19,,,South Carolina,ACC,5
+227,27,Dominic Lovett,Georgia,WR,2024-05-19,,,Georgia,SEC,5
+228,8,Miles Frazier,LSU,OT,2024-05-19,,,Louisiana,SEC,5
+229,36,Jaheim Thomas,Wisconsin,LB,2024-05-19,,,Wisconsin,Big Ten,5
+230,38,Jared Ivey,Ole Miss,EDGE,2024-05-19,,,Mississippi,SEC,5
+231,35,Vershon Lee,South Carolina,IOL,2024-05-19,,,South Carolina,SEC,5
+232,34,Johnny Hodges,TCU,LB,2024-05-19,,,Texas,Big 12,5
+233,36,Kobe Pace,Virginia,RB,2024-05-19,,,Virginia,ACC,5
+234,36,Jimmy Horn Jr.,Colorado,WR,2024-05-19,,,Colorado,Big 12,5
+235,38,Jaylin Noel,Iowa State,WR,2024-05-19,,,Iowa,Big 12,5
+236,41,Eugene Asante,Auburn,LB,2024-05-19,,,Alabama,SEC,5
+237,41,J.C. Davis,Illinois,OT,2024-05-19,,,Illinois,Big Ten,5
+238,33,Keandre Lambert-Smith,Penn State,WR,2024-05-19,,,Pennsylvania,Big Ten,5
+239,1,Tahj Brooks,Texas Tech,RB,2024-05-19,,,Texas,Big 12,5
+240,2,Brian Ugwu,Miami (OH),EDGE,2024-05-19,,,Ohio,FBS - MAC,5
+241,82,Chris Marshall,Texas A&M,WR,2024-05-19,,,Texas,SEC,5
+242,85,C.J. Hicks,Ohio State,LB,2024-05-19,,,Ohio,Big Ten,5
+243,86,Shemar Stewart,Texas A&M,DL,2024-05-19,,,Texas,SEC,5
+244,89,L.T. Overton,Alabama,DL,2024-05-19,,,Alabama,SEC,5
+245,91,Gabriel Brownlow-Dindy,Texas A&M,DL,2024-05-19,,,Texas,SEC,5
+246,93,Travis Shaw,North Carolina,DL,2024-05-19,,,North Carolina,ACC,5
+247,94,Jihaad Campbell,Alabama,EDGE,2024-05-19,,,Alabama,SEC,5
+248,97,Ty Simpson,Alabama,QB,2024-05-19,,,Alabama,SEC,5
+249,98,Jaheim Singletary,Georgia,CB,2024-05-19,,,Georgia,SEC,5
+250,100,Jeadyn Lukus,Clemson,CB,2024-05-19,,,South Carolina,ACC,5
+251,102,Jaylen Sneed,Notre Dame,LB,2024-05-19,,,Indiana,FBS - Independent,2
+252,106,Aaron Anderson,LSU,WR,2024-05-19,,,Louisiana,SEC,2
+253,107,Elijah Pritchett,Alabama,OT,2024-05-19,,,Alabama,SEC,2
+254,108,Kiyaunta Goodwin,Kentucky,OT,2024-05-19,,,Kentucky,SEC,2
+255,110,Walker Howard,Ole Miss,QB,2024-05-19,,,Mississippi,SEC,2
+256,111,Emmanuel Henderson,Alabama,RB,2024-05-19,,,Alabama,SEC,2
+257,112,Raleek Brown,Arizona State,RB,2024-05-19,,,Arizona,Big 12,2
+258,113,Devin Brown,Ohio State,QB,2024-05-19,,,Ohio,Big Ten,2
+259,114,Kamari Wilson,Florida,S,2024-05-19,,,Florida,SEC,2
+260,117,Enai White,Texas A&M,EDGE,2024-05-19,,,Texas,SEC,2
+261,118,Sam McCall,Florida State,S,2024-05-19,,,Florida,ACC,2
+262,121,Kevin Coleman,Jackson State,WR,2024-05-19,,,Mississippi,FCS,2
+263,122,Kaden Saunders,Penn State,WR,2024-05-19,,,Pennsylvania,Big Ten,2
+264,123,Shazz Preston,Alabama,WR,2024-05-19,,,Alabama,SEC,2
+265,125,Zion Branch,USC,S,2024-05-19,,,California,Big Ten,2
+266,126,Anthony Lucas,Texas A&M,DL,2024-05-19,,,Texas,SEC,2
+267,127,Kenyatta Jackson,Ohio State,EDGE,2024-05-19,,,Ohio,Big Ten,2
+268,129,Branson Robinson,Georgia,RB,2024-05-19,,,Georgia,SEC,2
+269,130,Omari Abor,SMU,EDGE,2024-05-19,,,Texas,ACC,2
+270,131,Kam Dewberry,Texas A&M,IOL,2024-05-19,,,Texas,SEC,2
+271,132,Khurtiss Perry,Alabama,DL,2024-05-19,,,Alabama,SEC,2
+272,135,Smoke Bouie,Texas A&M,S,2024-05-19,,,Texas,SEC,2
+273,136,P.J. Williams,Texas A&M,OT,2024-05-19,,,Texas,SEC,2
+274,137,Cyrus Moss,Miami (FL),EDGE,2024-05-19,,,Florida,ACC,2
+275,139,Shawn Murphy,Florida State,LB,2024-05-19,,,Florida,ACC,2
+276,140,C.J. Williams,USC,WR,2024-05-19,,,California,Big Ten,2
+277,141,Andre Greene Jr.,Virginia,WR,2024-05-19,,,Virginia,ACC,2
+278,142,Quency Wiggins,Colorado,DL,2024-05-19,,,Colorado,Big 12,2
+279,144,Kobe Prentice,Alabama,WR,2024-05-19,,,Alabama,SEC,2
+280,145,Kaleb Brown,Iowa,WR,2024-05-19,,,Iowa,Big Ten,2
+281,146,Toriano Pride,Missouri,CB,2024-05-19,,,Missouri,SEC,2
+282,147,Julian Humphrey,Georgia,CB,2024-05-19,,,Georgia,SEC,2
+283,148,Le'Veon Moss,Texas A&M,RB,2024-05-19,,,Texas,SEC,2
+284,149,Terrance Brooks,Texas,CB,2024-05-19,,,Texas,SEC,2
+285,151,Joe Brunner,Wisconsin,OT,2024-05-19,,,Wisconsin,Big Ten,2
+286,152,Kendrick Law,Alabama,WR,2024-05-19,,,Alabama,SEC,2
+287,153,Jamarion Miller,Alabama,RB,2024-05-19,,,Alabama,SEC,2
+288,154,Kyion Grayes,Ohio State,WR,2024-05-19,,,Ohio,Big Ten,2
+289,156,Nyjalik Kelly,Miami (FL),DL,2024-05-19,,,Florida,ACC,2
+290,157,Neto Umeozulu,Texas,IOL,2024-05-19,,,Texas,SEC,2
+291,158,Jordan Hudson,TCU,WR,2024-05-19,,,Texas,Big 12,2
+292,160,Malick Sylla,Texas A&M,EDGE,2024-05-19,,,Texas,SEC,2
+293,161,Jake Johnson,North Carolina,TE,2024-05-19,,,North Carolina,ACC,2
+294,164,Gavin Sawchuk,Oklahoma,RB,2024-05-19,,,Oklahoma,SEC,2
+295,165,George Pettaway,North Carolina,RB,2024-05-19,,,North Carolina,ACC,2
+296,167,Braylin Presley,Tulsa,WR,2024-05-19,,,Oklahoma,FBS - AAC,2
+297,168,Nick Evers,Wisconsin,QB,2024-05-19,,,Wisconsin,Big Ten,2
+298,170,Cole Hutson,Texas,IOL,2024-05-19,,,Texas,SEC,2
+299,174,Jaren Kanak,Oklahoma,LB,2024-05-19,,,Oklahoma,SEC,2
+300,176,Jacolby Spells,West Virginia,CB,2024-05-19,,,West Virginia,Big 12,2
+301,178,Julian Armella,Florida State,OT,2024-05-19,,,Florida,ACC,1
+302,179,Tegra Tshabola,Ohio State,OT,2024-05-19,,,Ohio,Big Ten,1
+303,180,A.J. Swann,Vanderbilt,QB,2024-05-19,,,Tennessee,SEC,1
+304,181,Donovan Green,Texas A&M,TE,2024-05-19,,,Texas,SEC,1
+305,183,Justice Finkley,Texas,EDGE,2024-05-19,,,Texas,SEC,1
+306,184,Joshua Josephs,Tennessee,EDGE,2024-05-19,,,Tennessee,SEC,1
+307,185,Jaleel Skinner,Miami (FL),TE,2024-05-19,,,Florida,ACC,1
+308,186,TreVonte Citizen,Miami (FL),RB,2024-05-19,,,Florida,ACC,1
+309,187,Dayne Shor,UConn,OT,2024-05-19,,,Connecticut,FBS - AAC,1
+310,189,Jaishawn Barham,Michigan,LB,2024-05-19,,,Michigan,Big Ten,1
+311,190,Kaytron Allen,Penn State,RB,2024-05-19,,,Pennsylvania,Big Ten,1
+312,192,Talyn Shettron,Oklahoma State,WR,2024-05-19,,,Oklahoma,Big 12,1
+313,193,Kaden Helms,Oklahoma,TE,2024-05-19,,,Oklahoma,SEC,1
+314,194,Jaylon Glover,Utah,RB,2024-05-19,,,Utah,Big 12,1
+315,198,M.J. Morris,NC State,QB,2024-05-19,,,North Carolina,ACC,1
+316,199,R Mason Thomas,Oklahoma,EDGE,2024-05-19,,,Oklahoma,SEC,1
+317,200,Devin Moore,Florida,CB,2024-05-19,,,Florida,SEC,1
+318,201,Antonio Gates Jr.,Michigan State,WR,2024-05-19,,,Michigan,Big Ten,1
+319,202,Keaten Wade,Kentucky,EDGE,2024-05-19,,,Kentucky,SEC,1
+320,203,Devon Jackson,Oregon,LB,2024-05-19,,,Oregon,Big Ten,1
+321,205,Gunner Stockton,Georgia,QB,2024-05-19,,,Georgia,SEC,1
+322,206,Jack Pedersen,UCLA,RB,2024-05-19,,,California,Big Ten,1
+323,207,Ryan Otton,Washington,TE,2024-05-19,,,Washington,Big Ten,1
+324,213,Carson Hinzman,Ohio State,IOL,2024-05-19,,,Ohio,Big Ten,1
+325,214,Dylan Sampson,Tennessee,RB,2024-05-19,,,Tennessee,SEC,1
+326,215,Wesley Bissainthe,Miami (FL),LB,2024-05-19,,,Florida,ACC,1
+327,216,Jordan James,Oregon,RB,2024-05-19,,,Oregon,Big Ten,1
+328,217,Maalik Murphy,Duke,QB,2024-05-19,,,North Carolina,ACC,1
+329,219,Emar'rion Winston,Oregon,EDGE,2024-05-19,,,Oregon,Big Ten,1
+330,220,Dallan Hayden,Ohio State,RB,2024-05-19,,,Ohio,Big Ten,1
+331,71,Ephesians Prysock,Arizona,CB,2024-05-19,,,Arizona,Big 12,1
+332,222,Holden Staes,Tennessee,TE,2024-05-19,,,Tennessee,SEC,1
+333,224,Amari Niblack,Texas,TE,2024-05-19,,,Texas,SEC,1
+334,225,Zavion Thomas,LSU,WR,2024-05-19,,,Louisiana,SEC,1
+335,226,Tobias Merriweather,California,WR,2024-05-19,,,California,ACC,1
+336,227,Darris Smith,Missouri,EDGE,2024-05-19,,,Missouri,SEC,1
+337,228,Earl Little II,Florida State,CB,2024-05-19,,,Florida,ACC,1
+338,229,Popeye Williams,Western Michigan,EDGE,2024-05-19,,,Michigan,FBS - MAC,1
+339,230,Jyaire Brown,LSU,CB,2024-05-19,,,Louisiana,SEC,1
+340,234,Ernest Hausmann,Michigan,LB,2024-05-19,,,Michigan,Big Ten,1
+341,237,Richard Reese,Baylor,RB,2024-05-19,,,Texas,Big 12,1
+342,238,Sean FitzSimmons,Pitt,DL,2024-05-19,,,Pennsylvania,ACC,1
+343,239,C.J. Donaldson,West Virginia,RB,2024-05-19,,,West Virginia,Big 12,1
+344,240,Pichon Wimbley,Georgia Southern,IOL,2024-05-19,,,Georgia,FBS - Sun Belt,1
+345,241,Gabe Jacas,Illinois,EDGE,2024-05-19,,,Illinois,Big Ten,1
+346,242,Jayden McGowan,Vanderbilt,WR,2024-05-19,,,Tennessee,SEC,1
+347,243,D.Q. Smith,South Carolina,S,2024-05-19,,,South Carolina,SEC,1
+348,244,Asani Redwood,West Virginia,DL,2024-05-19,,,West Virginia,Big 12,1
+349,245,Gavin Gibson,Maryland,CB,2024-05-19,,,Maryland,Big Ten,1
+350,246,John Bock II,Florida International,IOL,2024-05-19,,,Florida,FBS - CUSA,1
+351,247,Van Wells,Colorado,IOL,2024-05-19,,,Colorado,Big 12,1
+352,248,Owen McCown,UTSA,QB,2024-05-19,,,Texas,FBS - AAC,1
+353,249,Eddie Kelly,South Florida,DL,2024-05-19,,,Florida,FBS - AAC,1
+354,252,Andrew Paul,Georgia,RB,2024-05-19,,,Georgia,SEC,1
+355,254,A.J. Haulcy,Houston,S,2024-05-19,,,Texas,Big 12,1
+356,255,Josh Kattus,Kentucky,TE,2024-05-19,,,Kentucky,SEC,1
+357,257,Bryce McFerson,Notre Dame,P,2024-05-19,,,Indiana,FBS - Independent,1
+358,258,Brett Thorson,Georgia,P,2024-05-19,,,Georgia,SEC,1
+359,259,Max Fletcher,Arkansas,P,2024-05-19,,,Arkansas,SEC,1
+360,260,Alex Bacchetta,Penn State,P,2024-05-19,,,Pennsylvania,Big Ten,1
+361,261,Tyler Perkins,Iowa State,P,2024-05-19,,,Iowa,Big 12,1
+362,262,Ethan Moczulski,Texas A&M,K,2024-05-19,,,Texas,SEC,1
+363,263,Alex McPherson,Auburn,K,2024-05-19,,,Alabama,SEC,1
+364,264,Robert Gunn,Clemson,K,2024-05-19,,,South Carolina,ACC,1
+365,265,Zane Durant,Penn State,DL,2024-05-19,,,Pennsylvania,Big Ten,1
+366,268,Ti Mims,Southern Miss,WR,2024-05-19,,,Mississippi,FBS - CUSA,1
+367,270,Jordyn Tyson,Colorado,WR,2024-05-19,,,Colorado,Big 12,1
+368,271,Darren Agu,Vanderbilt,EDGE,2024-05-19,,,Tennessee,SEC,1
+369,272,D'Andre Martin,South Carolina,DL,2024-05-19,,,South Carolina,SEC,1
+370,273,Kyron Barnes,Southern Miss,OT,2024-05-19,,,Mississippi,FBS - CUSA,1
+371,274,Bryan Thomas Jr.,South Carolina,EDGE,2024-05-19,,,South Carolina,SEC,1
+372,275,Jaylin Marshall,Georgia Tech,S,2024-05-19,,,Georgia,ACC,1
+373,276,Jeremiah Earby,California,CB,2024-05-19,,,California,ACC,1
+374,60,Nic Anderson,Oklahoma,WR,2024-05-19,,,Oklahoma,SEC,1
+375,278,Brendan Sorsby,Cincinnati,QB,2024-05-19,,,Ohio,Big 12,1
+376,279,Nate Johnson,Vanderbilt,QB,2024-05-19,,,Tennessee,SEC,1
+377,281,Samuel Okunlola,Colorado,DL,2024-05-19,,,Colorado,Big 12,1
+378,283,Chris Brazzell,Tennessee,WR,2024-05-19,,,Tennessee,SEC,1
+379,284,Drew Azzopardi,Washington,OT,2024-05-19,,,Washington,Big Ten,1
+380,285,Carsen Ryan,Utah,TE,2024-05-19,,,Utah,Big 12,1
+381,286,Donovan Saunders,Texas A&M,CB,2024-05-19,,,Texas,SEC,1
+382,287,Jack Velling,Michigan State,TE,2024-05-19,,,Michigan,Big Ten,1
+383,288,Cameron Ball,Mississippi State,TE,2024-05-19,,,Mississippi,SEC,1
+384,289,Jayden Maiava,USC,QB,2024-05-19,,,California,Big Ten,1
+385,293,Jordan Pollard,San Jose State,LB,2024-05-19,,,California,FBS - Mountain West,1
+386,294,Lance St. Louis,Texas,LS,2024-05-19,,,Texas,SEC,1
+387,295,Eli Stein,Arkansas,LS,2024-05-19,,,Arkansas,SEC,1
+388,296,Rino Monteforte,Notre Dame,LS,2024-05-19,,,Indiana,FBS - Independent,1
+389,297,Nate Merchant,Coastal Carolina,LS,2024-05-19,,,South Carolina,FCS,1
+390,298,Jackson Lee,Florida International,LS,2024-05-19,,,Florida,FBS - CUSA,1
+391,299,Will Bettridge,Virginia,K,2024-05-19,,,Virginia,ACC,1
+392,300,John Love,Virginia Tech,K,2024-05-19,,,Virginia,ACC,1
+393,301,Bryan McCoy,Akron,LB,2024-05-19,,,Ohio,FBS - MAC,1
+394,302,Justin Joly,NC State,TE,2024-05-19,,,North Carolina,ACC,1
+395,303,Justin Kirkland,Oklahoma State,DL,2024-05-19,,,Oklahoma,Big 12,1
+396,306,Elijah Sarratt,Indiana,WR,2024-05-19,,,Indiana,Big Ten,1
+397,307,Kyle McCord,Syracuse,QB,2024-05-19,,,New York,ACC,1
+398,308,Brock Vandagriff,Kentucky,QB,2024-05-19,,,Kentucky,SEC,1
+399,136,Ja'Corey Brooks,Louisville,WR,2024-05-19,,,Kentucky,ACC,1
+400,310,Korey Foreman,Fresno State,DL,2024-05-19,,,California,FBS - Mountain West,1
+401,315,Sam Huard,Cal Poly,QB,2024-05-19,,,California,FCS,1
+402,316,Nolan Rucci,Wisconsin,OT,2024-05-19,,,Wisconsin,Big Ten,1
+403,317,Tommy Brockermeyer,TCU,OT,2024-05-19,,,Texas,Big 12,1
+404,319,Damon Payne,Alabama,DL,2024-05-19,,,Alabama,SEC,1
+405,320,Keeshawn Silver,Kentucky,DL,2024-05-19,,,Kentucky,SEC,1
+406,321,Sage Ryan,LSU,S,2024-05-19,,,Louisiana,SEC,1
+407,322,Camar Wheaton,SMU,RB,2024-05-19,,,Texas,ACC,1
+408,326,Evan Pryor,Cincinnati,RB,2024-05-19,,,Ohio,Big 12,1
+409,331,Nyland Green,Purdue,CB,2024-05-19,,,Indiana,Big Ten,1
+410,332,Aaron Willis,Houston,LB,2024-05-19,,,Texas,Big 12,1
+411,66,Ty Thompson,Oregon,QB,2024-05-19,,,Oregon,Big Ten,1
+412,335,Kaidon Salter,Liberty,QB,2024-05-19,,,Virginia,FBS - CUSA,1
+413,336,Deontae Lawson,Alabama,LB,2024-05-19,,,Alabama,SEC,1
+414,340,Corey Kiner,Cincinnati,RB,2024-05-19,,,Ohio,Big 12,1
+415,341,Agiye Hall,Texas,WR,2024-05-19,,,Texas,SEC,1
+416,342,Marcus Burris,Indiana,DL,2024-05-19,,,Indiana,Big Ten,1
+417,343,Raheem Anderson,Michigan,IOL,2024-05-19,,,Michigan,Big Ten,1
+418,344,Giovanni El-Hadi,Michigan,OT,2024-05-19,,,Michigan,Big Ten,1
+419,345,Jake Garcia,East Carolina,QB,2024-05-19,,,North Carolina,FBS - AAC,1
+420,346,Miller Moss,USC,QB,2024-05-19,,,California,Big Ten,1
+421,347,Kyron Drones,Virginia Tech,QB,2024-05-19,,,Virginia,ACC,1
+422,348,Preston Stone,SMU,QB,2024-05-19,,,Texas,ACC,1
+423,349,Sawyer Robertson,Baylor,QB,2024-05-19,,,Texas,Big 12,1
+424,350,Carlos Del Rio-Wilson,Syracuse,QB,2024-05-19,,,New York,ACC,1
+425,351,Behren Morton,Texas Tech,QB,2024-05-19,,,Texas,Big 12,1
+426,352,Luke Altmyer,Illinois,QB,2024-05-19,,,Illinois,Big Ten,1
+427,77,Connor Colby,Iowa,IOL,2024-05-19,,,Iowa,Big Ten,1
+428,357,Kaden Prather,Maryland,WR,2024-05-19,,,Maryland,Big Ten,1
+429,358,Teddy Prochazka,Nebraska,OT,2024-05-19,,,Nebraska,Big Ten,1
+430,359,Garrett Nussmeier,LSU,QB,2024-05-19,,,Louisiana,SEC,1
+431,360,Garrett Dellinger,LSU,OT,2024-05-19,,,Louisiana,SEC,1
+432,361,Jack Bech,TCU,WR,2024-05-19,,,Texas,Big 12,1
+433,362,Trevion Cooley,Louisville,RB,2024-05-19,,,Kentucky,ACC,1
+434,363,Bram Walden,Oregon,OT,2024-05-19,,,Oregon,Big Ten,1
+435,364,James Brockermeyer,Alabama,IOL,2024-05-19,,,Alabama,SEC,1
+436,365,Ben Christman,Kentucky,IOL,2024-05-19,,,Kentucky,SEC,1
+437,366,Dylan Fairchild,Georgia,IOL,2024-05-19,,,Georgia,SEC,1
+438,367,Jardin Gilbert,LSU,S,2024-05-19,,,Louisiana,SEC,1
+439,368,Easton Mascarenas-Arnold,USC,LB,2024-05-19,,,California,Big Ten,1
+440,369,Malik Benson,Florida State,WR,2024-05-19,,,Florida,ACC,1
+441,370,Savion Byrd,SMU,OT,2024-05-19,,,Texas,ACC,1
+442,371,Kadarius Calloway,California,RB,2024-05-19,,,California,ACC,1
+443,372,Terrence Ferguson,Florida State,IOL,2024-05-19,,,Florida,ACC,1
+444,373,Elliot Donald,Pitt,DL,2024-05-19,,,Pennsylvania,ACC,1
+445,374,Marcus Tate,Clemson,IOL,2024-05-19,,,South Carolina,ACC,1
+446,375,Payton Page,Clemson,DL,2024-05-19,,,South Carolina,ACC,1
+447,376,Zaire Patterson,Clemson,EDGE,2024-05-19,,,South Carolina,ACC,1
+448,377,Cade Denhoff,Clemson,DL,2024-05-19,,,South Carolina,ACC,1
+449,378,Ryan Linthicum,Clemson,IOL,2024-05-19,,,South Carolina,ACC,1
+450,379,Ethan Downs,Oklahoma,EDGE,2024-05-19,,,Oklahoma,SEC,1
+451,380,Jalil Farooq,Oklahoma,WR,2024-05-19,,,Oklahoma,SEC,1
+452,381,Kelvin Gilliam,Oklahoma,DL,2024-05-19,,,Oklahoma,SEC,1
+453,382,Cody Jackson,Oklahoma,WR,2024-05-19,,,Oklahoma,SEC,1
+454,383,Devonta Smith,Alabama,CB,2024-05-19,,,Alabama,SEC,1
+455,384,Keanu Koht,Alabama,EDGE,2024-05-19,,,Alabama,SEC,1
+456,385,Monkell Goodwine,Alabama,DL,2024-05-19,,,Alabama,SEC,1
+457,386,Terrence Ferguson II,Alabama,IOL,2024-05-19,,,Alabama,SEC,1
+458,387,Clayton Smith,Arizona State,EDGE,2024-05-19,,,Arizona,Big 12,1
+459,388,Dylan Brooks,Kansas,EDGE,2024-05-19,,,Kansas,Big 12,1
+460,389,Drew Kendall,Boston College,IOL,2024-05-19,,,Massachusetts,ACC,1
+461,390,Byron Cardwell,California,RB,2024-05-19,,,California,ACC,1
+462,391,Austin Barber,Florida,OT,2024-05-19,,,Florida,SEC,1
+463,392,Tyreak Sapp,Florida,DL,2024-05-19,,,Florida,SEC,1
+464,393,Jeremiah Williams,Florida,EDGE,2024-05-19,,,Florida,SEC,1
+465,394,Donovan McMillon,Pitt,S,2024-05-19,,,Pennsylvania,ACC,1
+466,395,Destyn Hill,Florida State,WR,2024-05-19,,,Florida,ACC,1
+467,396,Tyrion Ingram-Dawkins,Georgia,DL,2024-05-19,,,Georgia,SEC,1
+468,397,David Daniel-Sisavanh,Georgia,S,2024-05-19,,,Georgia,SEC,1
+469,398,Jonathan Jefferson,SMU,DL,2024-05-19,,,Texas,ACC,1
+470,399,Micah Morris,Georgia,IOL,2024-05-19,,,Georgia,SEC,1
+471,400,Christian Leary,Georgia Tech,WR,2024-05-19,,,Georgia,ACC,1
+472,401,Quaydarius Davis,Texas Southern,WR,2024-05-19,,,Texas,FCS,1
+473,402,Damarius McGhee,Kansas,CB,2024-05-19,,,Kansas,Big 12,1
+474,403,Jager Burton,Kentucky,IOL,2024-05-19,,,Kentucky,SEC,1
+475,404,Chris Hilton,LSU,WR,2024-05-19,,,Louisiana,SEC,1
+476,405,Jakailin Johnson,LSU,CB,2024-05-19,,,Louisiana,SEC,1
+477,406,Deion Smith,Ole Miss,WR,2024-05-19,,,Mississippi,SEC,1
+478,407,Armoni Goodwin,LSU,RB,2024-05-19,,,Louisiana,SEC,1
+479,408,Derrick Davis Jr.,Pitt,S,2024-05-19,,,Pennsylvania,ACC,1
+480,409,Saivion Jones,LSU,EDGE,2024-05-19,,,Louisiana,SEC,1
+481,410,Jabari Ishmael,Marshall,EDGE,2024-05-19,,,West Virginia,FBS - CUSA,1
+482,411,Romello Brinson,SMU,WR,2024-05-19,,,Texas,ACC,1
+483,412,Jacolby George,Miami (FL),WR,2024-05-19,,,Florida,ACC,1
+484,413,Laurance Seymore,Akron,IOL,2024-05-19,,,Ohio,FBS - MAC,1
+485,414,Elijah Arroyo,Miami (FL),TE,2024-05-19,,,Florida,ACC,1
+486,415,Tunmise Adeleye,Texas State,DL,2024-05-19,,,Texas,FBS - Sun Belt,1
+487,416,Tywone Malone,Ohio State,DL,2024-05-19,,,Ohio,Big Ten,1
+488,417,Michael Trigg,Ole Miss,TE,2024-05-19,,,Mississippi,SEC,1
+489,418,Dacari Collins,NC State,WR,2024-05-19,,,North Carolina,ACC,1
+490,419,Thomas Fidone II,Nebraska,TE,2024-05-19,,,Nebraska,Big Ten,1
+491,420,Tommi Hill,Nebraska,WR,2024-05-19,,,Nebraska,Big Ten,1
+492,421,Corey Collier Jr.,Nebraska,S,2024-05-19,,,Nebraska,Big Ten,1
+493,422,Jahvaree Ritzie,North Carolina,DL,2024-05-19,,,North Carolina,ACC,1
+494,423,Kamarro Edmonds,East Carolina,RB,2024-05-19,,,North Carolina,FBS - AAC,1
+495,424,RaRa Dillworth,Troy,LB,2024-05-19,,,Alabama,FBS - Sun Belt,1
+496,425,Rocco Spindler,Notre Dame,IOL,2024-05-19,,,Indiana,FBS - Independent,1
+497,426,Lorenzo Styles Jr.,Ohio State,WR,2024-05-19,,,Ohio,Big Ten,1
+498,427,Deion Colzie,Notre Dame,WR,2024-05-19,,,Indiana,FBS - Independent,1
+499,428,Gabriel Rubio,Notre Dame,DL,2024-05-19,,,Indiana,FBS - Independent,1
+500,429,Prince Kollie,Vanderbilt,LB,2024-05-19,,,Tennessee,SEC,1
+501,430,Zen Michalski,Ohio State,OT,2024-05-19,,,Ohio,Big Ten,1
+502,431,Jayden Ballard,Ohio State,WR,2024-05-19,,,Ohio,Big Ten,1
+503,432,J.K. Johnson,LSU,CB,2024-05-19,,,Louisiana,SEC,1
+504,433,Kendal Daniels,Oklahoma State,S,2024-05-19,,,Oklahoma,Big 12,1
+505,434,Avante Dickerson,Utah State,CB,2024-05-19,,,Utah,FBS - Mountain West,1
+506,435,Malik McClain,Penn State,WR,2024-05-19,,,Pennsylvania,Big Ten,1
+507,436,L.J. Johnson Jr.,SMU,RB,2024-05-19,,,Texas,ACC,1
+508,437,Wilfredo Aybar,Stanford,EDGE,2024-05-19,,,California,ACC,1
+509,438,Alijah Clark,Syracuse,CB,2024-05-19,,,New York,ACC,1
+510,439,Ezra Dotson-Oyetade,TCU,IOL,2024-05-19,,,Texas,Big 12,1
+511,440,JoJo Earle,TCU,WR,2024-05-19,,,Texas,Big 12,1
+512,441,Dont'e Thornton,Tennessee,WR,2024-05-19,,,Tennessee,SEC,1
+513,442,Shadrach Banks,TCU,WR,2024-05-19,,,Texas,Big 12,1
+514,443,Lee Hunter,UCF,DL,2024-05-19,,,Florida,Big 12,1
+515,444,Devin Kirkwood,UCLA,CB,2024-05-19,,,California,Big Ten,1
+516,445,Jay Toia,UCLA,DL,2024-05-19,,,California,Big Ten,1
+517,446,Jaylin Davies,UCLA,CB,2024-05-19,,,California,Big Ten,1
+518,447,Latrell McCutchin,Houston,CB,2024-05-19,,,Texas,Big 12,1
+519,448,Kyron Ware-Hudson,USC,WR,2024-05-19,,,California,Big Ten,1
+520,449,Julien Simon,Tulsa,LB,2024-05-19,,,Oklahoma,FBS - AAC,1
+521,450,Raesjon Davis,USC,LB,2024-05-19,,,California,Big Ten,1
+522,451,Prophet Brown,USC,CB,2024-05-19,,,California,Big Ten,1
+523,452,Ceyair Wright,USC,CB,2024-05-19,,,California,Big Ten,1
+524,453,Ethan Calvert,Cal Poly,LB,2024-05-19,,,California,FCS,1
+525,454,Bryce Carter,Virginia,DL,2024-05-19,,,Virginia,ACC,1
+526,455,Reid Carrico,West Virginia,LB,2024-05-19,,,West Virginia,Big 12,1
+527,456,J.P. Benzschawel,Wisconsin,OT,2024-05-19,,,Wisconsin,Big Ten,1
+528,70,Tyler Onyedim,Iowa State,DL,2024-05-19,,,Iowa,Big 12,1
+529,127,Jared Brown,Coastal Carolina,WR,2024-05-19,,,South Carolina,FCS,1
+530,119,Jerand Bradley,Texas Tech,WR,2024-05-19,,,Texas,Big 12,1
+531,465,Chris Paul Jr.,Ole Miss,LB,2024-05-19,,,Mississippi,SEC,1
+532,467,Chamon Metayer,Colorado,TE,2024-05-19,,,Colorado,Big 12,1
+533,470,Cyrus Allen,Texas A&M,WR,2024-05-19,,,Texas,SEC,1
+534,89,Oronde Gadsden II,Syracuse,TE,2024-05-19,,,New York,ACC,1
+535,144,Barryn Sorrell,Texas,EDGE,2024-05-19,,,Texas,SEC,1
+536,100,Dorian Singer,USC,WR,2024-05-19,,,California,Big Ten,1
+537,477,Jarquez Hunter,Auburn,RB,2024-05-19,,,Alabama,SEC,1
+538,13,Khordae Sydnor,Purdue,EDGE,2024-05-19,,,Indiana,Big Ten,1
+539,481,Seth Henigan,Memphis,QB,2024-05-19,,,Tennessee,FBS - AAC,1
+540,120,Tyreek Chappell,Texas A&M,CB,2024-05-19,,,Texas,SEC,1
+541,483,Jack Howell,Colorado State,S,2024-05-19,,,Colorado,FBS - Mountain West,1
+542,142,Justin Walley,Minnesota,CB,2024-05-19,,,Minnesota,Big Ten,1
+543,488,Antario Brown,Northern Illinois,RB,2024-05-19,,,Illinois,FBS - MAC,1
+544,491,Caiden Woullard,Oklahoma,EDGE,2024-05-19,,,Oklahoma,SEC,1
+545,492,B.J. Green,Colorado,DL,2024-05-19,,,Colorado,Big 12,1
+546,493,Jack Kelly,BYU,EDGE,2024-05-19,,,Utah,Big 12,1
+547,494,Cashius Howell,Texas A&M,EDGE,2024-05-19,,,Texas,SEC,1
+548,495,Corey Platt Jr.,Houston,LB,2024-05-19,,,Texas,Big 12,1
+549,496,Logan Diggs,Ole Miss,RB,2024-05-19,,,Mississippi,SEC,1
+550,497,Cole Rusk,Illinois,TE,2024-05-19,,,Illinois,Big Ten,1
+551,500,Montrell Johnson,Florida,RB,2024-05-19,,,Florida,SEC,1
+552,501,Rara Thomas,Georgia,WR,2024-05-19,,,Georgia,SEC,1
+553,502,Alton McCaskill IV,Colorado,RB,2024-05-19,,,Colorado,Big 12,1
+554,503,Pat Bryant,Illinois,WR,2024-05-19,,,Illinois,Big Ten,1
+555,504,Dante Trader Jr.,Maryland,S,2024-05-19,,,Maryland,Big Ten,1
+556,109,Francisco Mauigoa,Miami (FL),LB,2024-05-19,,,Florida,ACC,1
+557,506,Jayden Thomas,Notre Dame,WR,2024-05-19,,,Indiana,FBS - Independent,1
+558,507,Jaden Bray,West Virginia,WR,2024-05-19,,,West Virginia,Big 12,1
+559,508,De'Zhaun Stribling,Oklahoma State,WR,2024-05-19,,,Oklahoma,Big 12,1
+560,95,Darian Chestnut,Syracuse,CB,2024-05-19,,,New York,ACC,1
+561,510,Eric Gentry,USC,LB,2024-05-19,,,California,Big Ten,1
+562,511,Micah Pettus,Ole Miss,OT,2024-05-19,,,Mississippi,SEC,1
+563,514,Marcus Harris,California,CB,2024-05-19,,,California,ACC,1
+564,515,Will Kacmarek,Ohio State,TE,2024-05-19,,,Ohio,Big Ten,1
+565,516,Tanner Koziol,Ball State,TE,2024-05-19,,,Indiana,FBS - MAC,1
+566,517,Cade Zimmerly,Bowling Green,IOL,2024-05-19,,,Ohio,FBS - MAC,1
+567,518,Tyrone Howell,Louisiana-Monroe,WR,2024-05-19,,,Louisiana,FBS - Sun Belt,1
+568,520,Preston Hodge,Colorado,S,2024-05-19,,,Colorado,Big 12,1
+569,521,Bauer Sharp,Oklahoma,TE,2024-05-19,,,Oklahoma,SEC,1
+570,522,Sebastian Valdez,Washington,DL,2024-05-19,,,Washington,Big Ten,1
+571,523,Seydou Traore,Mississippi State,TE,2024-05-19,,,Mississippi,SEC,1
+572,524,Kamryn Waites,Florida,OT,2024-05-19,,,Florida,SEC,1
+573,525,Roderick Brown,North Texas,DL,2024-05-19,,,Texas,FBS - AAC,1
+574,526,D.J. Uiagalelei,Florida State,QB,2024-05-19,,,Florida,ACC,1
+575,527,Julian Fleming,Penn State,WR,2024-05-19,,,Pennsylvania,Big Ten,1
+576,20,Jordan Burch,Oregon,DL,2024-05-19,,,Oregon,Big Ten,1
+577,11,Tony Grimes,UNLV,CB,2024-05-19,,,Nevada,FBS - Mountain West,1
+578,528,Justin Flowe,Arizona,LB,2024-05-19,,,Arizona,Big 12,1
+579,529,Sav'ell Smalls,Colorado,TE,2024-05-19,,,Colorado,Big 12,1
+580,530,Dontae Manning,Oregon,CB,2024-05-19,,,Oregon,Big Ten,1
+581,531,Demond Demas,Texas A&M,WR,2024-05-19,,,Texas,SEC,1
+582,93,Tyler Van Dyke,Wisconsin,QB,2024-05-19,,,Wisconsin,Big Ten,1
+583,533,Chris Tyree,Virginia,WR,2024-05-19,,,Virginia,ACC,1
+584,534,Max Johnson,North Carolina,QB,2024-05-19,,,North Carolina,ACC,1
+585,535,E.J. Smith,Texas A&M,RB,2024-05-19,,,Texas,SEC,1
+586,536,Fred Davis II,UCF,CB,2024-05-19,,,Florida,Big 12,1
+587,537,Chantz Williams,Miami (FL),EDGE,2024-05-19,,,Florida,ACC,1
+588,538,Drew Pyne,Arizona State,QB,2024-05-19,,,Arizona,Big 12,1
+589,539,Key Lawrence,Oklahoma,S,2024-05-19,,,Oklahoma,SEC,1
+590,541,Jeff Sims,Nebraska,QB,2024-05-19,,,Nebraska,Big Ten,1
+591,117,Jalin Conyers,Texas Tech,TE,2024-05-19,,,Texas,Big 12,1
+592,543,Chip Trayanum,Kentucky,RB,2024-05-19,,,Kentucky,SEC,1
+593,546,R.J. Mickens,Clemson,S,2024-05-19,,,South Carolina,ACC,1
+594,30,Jo'Quavious Marks,USC,RB,2024-05-19,,,California,Big Ten,1
+595,549,Malik Hornsby,Texas State,QB,2024-05-19,,,Texas,FBS - Sun Belt,1
+596,550,Hudson Card,Purdue,QB,2024-05-19,,,Indiana,Big Ten,1
+597,551,Haynes King,Georgia Tech,QB,2024-05-19,,,Georgia,ACC,1
+598,552,Ja'Quinden Jackson,Arkansas,RB,2024-05-19,,,Arkansas,SEC,1
+599,553,Chimere Dike,Wisconsin,WR,2024-05-19,,,Wisconsin,Big Ten,1
+600,555,Gus Hartwig,Purdue,IOL,2024-05-19,,,Indiana,Big Ten,1
+601,557,J.J. Pegues,Ole Miss,DL,2024-05-19,,,Mississippi,SEC,1
+602,558,Tonka Hemingway,South Carolina,DL,2024-05-19,,,South Carolina,SEC,1
+603,560,Reggie Grimes,Oklahoma,EDGE,2024-05-19,,,Oklahoma,SEC,1
+604,561,Kitan Crawford,Texas,S,2024-05-19,,,Texas,SEC,1
+605,564,Yahya Black,Iowa,EDGE,2024-05-19,,,Iowa,Big Ten,1
+606,565,Elijhah Badger,Arizona State,WR,2024-05-19,,,Arizona,Big 12,1
+607,566,Andrew Gentry,Michigan,OT,2024-05-19,,,Michigan,Big Ten,1
+608,567,Myles Hinton,Michigan,OT,2024-05-19,,,Michigan,Big Ten,1
+609,568,Makari Paige,Michigan,S,2024-05-19,,,Michigan,Big Ten,1
+610,569,Jack Miller III,Florida,QB,2024-05-19,,,Florida,SEC,1
+611,570,Traeshon Holden,Oregon,WR,2024-05-19,,,Oregon,Big Ten,1
+612,571,Mason Richman,Iowa,OT,2024-05-19,,,Iowa,Big Ten,1
+613,574,Jerrin Thompson,Auburn,S,2024-05-19,,,Alabama,SEC,1
+614,575,Bangally Kamara,South Carolina,LB,2024-05-19,,,South Carolina,SEC,1
+615,576,Demouy Kennedy,Alabama,LB,2024-05-19,,,Alabama,SEC,1
+616,577,Vernon Broughton,Texas,DL,2024-05-19,,,Texas,SEC,1
+617,579,Tosh Baker,Notre Dame,OT,2024-05-19,,,Indiana,FBS - Independent,1
+618,580,Jalen Rivers,Miami (FL),OT,2024-05-19,,,Florida,ACC,1
+619,143,Patrick Jenkins,Tulane,DL,2024-05-19,,,Louisiana,FBS - AAC,1
+620,582,Gee Scott Jr.,Ohio State,TE,2024-05-19,,,Ohio,Big Ten,1
+621,583,Peny Boone,Louisville,RB,2024-05-19,,,Kentucky,ACC,1
+622,584,Roydell Williams,Florida State,RB,2024-05-19,,,Florida,ACC,1
+623,585,Mark Redman,Louisville,TE,2024-05-19,,,Kentucky,ACC,1
+624,586,Cody Simon,Ohio State,LB,2024-05-19,,,Ohio,Big Ten,1
+625,587,DeMonte Capehart,Clemson,DL,2024-05-19,,,South Carolina,ACC,1
+626,588,Walker Parks,Clemson,OT,2024-05-19,,,South Carolina,ACC,1
+627,589,E.J. Williams,Indiana,WR,2024-05-19,,,Indiana,Big Ten,1
+628,590,Malcolm Greene,Virginia,S,2024-05-19,,,Virginia,ACC,1
+629,591,Xavion Alford,Arizona State,S,2024-05-19,,,Arizona,Big 12,1
+630,592,Troy Omeire,Arizona State,WR,2024-05-19,,,Arizona,Big 12,1
+631,593,Joshua Braun,Arkansas,OT,2024-05-19,,,Arkansas,SEC,1
+632,594,Zykeivous Walker,Auburn,DL,2024-05-19,,,Alabama,SEC,1
+633,595,Jayson Jones,Auburn,DL,2024-05-19,,,Alabama,SEC,1
+634,596,Xavier Carlton,California,EDGE,2024-05-19,,,California,ACC,1
+635,597,R.J. Moten,Florida,S,2024-05-19,,,Florida,SEC,1
+636,598,Jalen Kimber,Florida,CB,2024-05-19,,,Florida,SEC,1
+637,599,Derek Wingo,Florida,LB,2024-05-19,,,Florida,SEC,1
+638,600,Demorie Tate,Florida A&M,CB,2024-05-19,,,Florida,FCS,1
+639,601,Stephen Dix Jr.,Marshall,LB,2024-05-19,,,West Virginia,FBS - CUSA,1
+640,602,Chad Lindberg,Georgia,OT,2024-05-19,,,Georgia,SEC,1
+641,603,Arian Smith,Georgia,WR,2024-05-19,,,Georgia,SEC,1
+642,604,Trey Wedig,Indiana,OT,2024-05-19,,,Indiana,Big Ten,1
+643,606,Ruben Hyppolite II,Maryland,LB,2024-05-19,,,Maryland,Big Ten,1
+644,607,Kalel Mullings,Michigan,RB,2024-05-19,,,Michigan,Big Ten,1
+645,608,Jah Joyner,Minnesota,EDGE,2024-05-19,,,Minnesota,Big Ten,1
+646,609,Ladarius Tennison,Ole Miss,S,2024-05-19,,,Mississippi,SEC,1
+647,610,Demon Clowney,Charlotte,EDGE,2024-05-19,,,North Carolina,FBS - AAC,1
+648,611,M.J. Sherman,Nebraska,LB,2024-05-19,,,Nebraska,Big Ten,1
+649,612,Nate McCollum,North Carolina,WR,2024-05-19,,,North Carolina,ACC,1
+650,613,Desmond Evans,North Carolina,EDGE,2024-05-19,,,North Carolina,ACC,1
+651,614,DeaMonte Trayanum,Ohio State,RB,2024-05-19,,,Ohio,Big Ten,1
+652,129,Bud Clark,TCU,S,2024-05-19,,,Texas,Big 12,1
+653,616,Omari Thomas,Tennessee,DL,2024-05-19,,,Tennessee,SEC,1
+654,617,Aki Ogunbiyi,Texas A&M,IOL,2024-05-19,,,Texas,SEC,1
+655,619,Will Rogers,Washington,QB,2024-05-19,,,Washington,Big Ten,1
+656,111,Will Howard,Ohio State,QB,2024-05-19,,,Ohio,Big Ten,1
+657,623,Deshawn Pace,Cincinnati,S,2024-05-19,,,Ohio,Big 12,1
+658,624,Caullin Lacy,Louisville,WR,2024-05-19,,,Kentucky,ACC,1
+659,626,Marcus Carroll,Missouri,RB,2024-05-19,,,Missouri,SEC,1
+660,627,Teddye Buchanan,California,LB,2024-05-19,,,California,ACC,1
+661,628,Kyle Monangai,Rutgers,RB,2024-05-19,,,New Jersey,Big Ten,1
+662,631,Jayden de Laura,Arizona,QB,2024-05-19,,,Arizona,Big 12,1
+663,632,Nate Noel,Appalachian State,RB,2024-05-19,,,North Carolina,FBS - Sun Belt,1
+664,633,Tyler Warren,Penn State,TE,2024-05-19,,,Pennsylvania,Big Ten,1
+665,635,Gerald Mincey,Tennessee,OT,2024-05-19,,,Tennessee,SEC,1
+666,636,Micah Mazzccua,Florida,IOL,2024-05-19,,,Florida,SEC,1
+667,637,Seth McLaughlin,Ohio State,IOL,2024-05-19,,,Ohio,Big Ten,1
+668,638,Chidozie Nwankwo,Houston,DL,2024-05-19,,,Texas,Big 12,1
+669,642,T.J. Finley,Texas State,QB,2024-05-19,,,Texas,FBS - Sun Belt,1
+670,643,Rivaldo Fairweather,Auburn,TE,2024-05-19,,,Alabama,SEC,1
+671,647,Brady Cook,Missouri,QB,2024-05-19,,,Missouri,SEC,1
+672,151,Deontae Craig,Iowa,DL,2024-05-19,,,Iowa,Big Ten,1
+673,649,Marlowe Wax,Syracuse,LB,2024-05-19,,,New York,ACC,1
+674,650,Lawrance Toafili,Florida State,RB,2024-05-19,,,Florida,ACC,1
+675,652,Davonte Brown,Florida State,CB,2024-05-19,,,Florida,ACC,1
+676,653,Kole Taylor,West Virginia,TE,2024-05-19,,,West Virginia,Big 12,1
+677,157,LaMiles Brooks,Georgia Tech,S,2024-05-19,,,Georgia,ACC,1
+678,656,Willie Lampkin,North Carolina,IOL,2024-05-19,,,North Carolina,ACC,1
+679,38,Xavier Restrepo,Miami (FL),WR,2024-05-19,,,Florida,ACC,1
+680,135,Robert Scott Jr.,Florida State,OT,2024-05-19,,,Florida,ACC,1
+681,154,Paris Shand,LSU,DL,2024-05-19,,,Louisiana,SEC,1
+682,661,Trey Amos,Ole Miss,CB,2024-05-19,,,Mississippi,SEC,1
+683,662,Kyle Kennard,South Carolina,EDGE,2024-05-19,,,South Carolina,SEC,1
+684,663,Jahmal Banks,Nebraska,WR,2024-05-19,,,Nebraska,Big Ten,1
+685,664,Silas Bolden,Texas,WR,2024-05-19,,,Texas,SEC,1
+686,665,Josh Fryar,Ohio State,OT,2024-05-19,,,Ohio,Big Ten,1
+687,666,Ja'Had Carter,Ohio State,S,2024-05-19,,,Ohio,Big Ten,1
+688,667,D.J. Graham,Oklahoma,CB,2024-05-19,,,Oklahoma,SEC,1
+689,668,Corey Rucker,Arkansas State,WR,2024-05-19,,,Arkansas,FBS - Sun Belt,1
+690,669,Dillon Wade,Auburn,OT,2024-05-19,,,Alabama,SEC,1
+691,670,Dominic Richardson,Baylor,RB,2024-05-19,,,Texas,Big 12,1
+692,671,Nate Rutchena,California,LB,2024-05-19,,,California,ACC,1
+693,672,Donte Kent,Central Michigan,CB,2024-05-19,,,Michigan,FBS - MAC,1
+694,673,Braydon Bennett,Coastal Carolina,RB,2024-05-19,,,South Carolina,FCS,1
+695,159,Jalen White,Georgia Southern,RB,2024-05-19,,,Georgia,FBS - Sun Belt,1
+696,675,Tyler Grubbs,Tulane,LB,2024-05-19,,,Louisiana,FBS - AAC,1
+697,676,Brandon Thomas,Memphis,RB,2024-05-19,,,Tennessee,FBS - AAC,1
+698,677,Jalen Berger,Michigan State,RB,2024-05-19,,,Michigan,Big Ten,1
+699,678,Cal Haladay,Michigan State,LB,2024-05-19,,,Michigan,Big Ten,1
+700,118,Danny Striggow,Minnesota,EDGE,2024-05-19,,,Minnesota,Big Ten,1
+701,680,Khari Coleman,Ole Miss,EDGE,2024-05-19,,,Mississippi,SEC,1
+702,153,Jordan Watkins,Ole Miss,WR,2024-05-19,,,Mississippi,SEC,1
+703,682,Aydan White,NC State,CB,2024-05-19,,,North Carolina,ACC,1
+704,683,Cam Porter,Northwestern,RB,2024-05-19,,,Illinois,Big Ten,1
+705,684,Clarence Lewis,Notre Dame,CB,2024-05-19,,,Indiana,FBS - Independent,1
+706,685,Konata Mumpfield,Pitt,WR,2024-05-19,,,Pennsylvania,ACC,1
+707,686,Aaron Lewis,Rutgers,EDGE,2024-05-19,,,New Jersey,Big Ten,1
+708,687,Marcus Bryant,SMU,OT,2024-05-19,,,Texas,ACC,1
+709,688,Karon Prunty,North Carolina A&T,CB,2024-05-19,,,North Carolina,FCS,1
+710,689,Stefon Thompson,Syracuse,LB,2024-05-19,,,New York,ACC,1
+711,690,Jake Majors,Texas,IOL,2024-05-19,,,Texas,SEC,1
+712,691,Courtland Ford,Kentucky,OT,2024-05-19,,,Kentucky,SEC,1
+713,692,Mason Cobb,USC,LB,2024-05-19,,,California,Big Ten,1
+714,693,Jahmeer Carter,Virginia,DL,2024-05-19,,,Virginia,ACC,1
+715,694,Dorian Strong,Virginia Tech,CB,2024-05-19,,,Virginia,ACC,1
+716,695,Fa'alili Fa'amoe,Washington State,IOL,2024-05-19,,,Washington,Pac 12,1
+717,698,Yam Banks,Ole Miss,S,2024-05-19,,,Mississippi,SEC,1
+718,699,Debo Williams,South Carolina,LB,2024-05-19,,,South Carolina,SEC,1
+719,701,Kendy Charles,Duke,DL,2024-05-19,,,North Carolina,ACC,1
+720,702,Nathan Carter,Michigan State,RB,2024-05-19,,,Michigan,Big Ten,1
+721,703,Noah Whittington,Oregon,RB,2024-05-19,,,Oregon,Big Ten,1
+722,704,Matthew Sluka,Holy Cross,QB,2024-05-19,,,Massachusetts,FCS,1
+723,33,Isaac TeSlaa,Arkansas,WR,2024-05-19,,,Arkansas,SEC,1
+724,160,Zemaiah Vaughn,Utah,CB,2024-05-19,,,Utah,Big 12,1
+725,149,Tavian Coleman,Texas State,DL,2024-05-19,,,Texas,FBS - Sun Belt,1
+726,709,Easton Kilty,Kansas State,OT,2024-05-19,,,Kansas,Big 12,1
+727,710,Anton Juncaj,Arkansas,DL,2024-05-19,,,Arkansas,SEC,1
+728,711,Dymere Miller,Rutgers,WR,2024-05-19,,,New Jersey,Big Ten,1
+729,712,Jonah Dalmas,Boise State,K,2024-05-19,,,Idaho,FBS - Mountain West,1
+730,713,Owen Daffer,North Carolina A&T,K,2024-05-19,,,North Carolina,FCS,1
+731,714,Jeremiah Walker,Stephen F. Austin,CB,2024-05-19,,,Texas,FCS,1
+732,715,Nick Andersen,Wake Forest,S,2024-05-19,,,North Carolina,ACC,1
+733,7,Theo Wease,Missouri,WR,2024-05-19,,,Missouri,SEC,1
+734,716,Logan Brown,Kansas,OT,2024-05-19,,,Kansas,Big 12,1
+735,717,John Emery Jr.,LSU,RB,2024-05-19,,,Louisiana,SEC,1
+736,718,Marcel Brooks,TCU,WR,2024-05-19,,,Texas,Big 12,1
+737,719,Trey Sanders,TCU,RB,2024-05-19,,,Texas,Big 12,1
+738,720,Zeke Correll,NC State,IOL,2024-05-19,,,North Carolina,ACC,1
+739,721,Hank Bachmeier,Wake Forest,QB,2024-05-19,,,North Carolina,ACC,1
+740,722,Frank Ladson Jr.,Miami (FL),WR,2024-05-19,,,Florida,ACC,1
+741,723,Jahfari Harvey,Miami (FL),DL,2024-05-19,,,Florida,ACC,1
+742,724,Jalen Catalon,UNLV,S,2024-05-19,,,Nevada,FBS - Mountain West,1
+743,138,K.J. Jefferson,UCF,QB,2024-05-19,,,Florida,Big 12,1
+744,158,Chez Mellusi,Wisconsin,RB,2024-05-19,,,Wisconsin,Big Ten,1
+745,75,Graham Mertz,Florida,QB,2024-05-19,,,Florida,SEC,1
+746,729,Cade McNamara,Iowa,QB,2024-05-19,,,Iowa,Big Ten,1
+747,730,Dominick Blaylock,Georgia Tech,WR,2024-05-19,,,Georgia,ACC,1
+748,732,Khris Bogle,Michigan State,EDGE,2024-05-19,,,Michigan,Big Ten,1
+749,74,Jestin Jacobs,Oregon,LB,2024-05-19,,,Oregon,Big Ten,1
+750,134,Woodi Washington,Oklahoma,CB,2024-05-19,,,Oklahoma,SEC,1
+751,735,Connor Bazelak,Bowling Green,QB,2024-05-19,,,Ohio,FBS - MAC,1
+752,736,David Gbenda,Texas,LB,2024-05-19,,,Texas,SEC,1
+753,121,Seth Coleman,Illinois,EDGE,2024-05-19,,,Illinois,Big Ten,1
+754,738,Tyler Johnson,Colorado,IOL,2024-05-19,,,Colorado,Big 12,1
+755,739,Trejan Bridges,Oklahoma,WR,2024-05-19,,,Oklahoma,SEC,1
+756,740,Jacob Lacey,Oklahoma,DL,2024-05-19,,,Oklahoma,SEC,1
+757,741,Keon Zipperer,Florida,TE,2024-05-19,,,Florida,SEC,1
+758,742,Avery Huff,Florida International,LB,2024-05-19,,,Florida,FBS - CUSA,1
+759,743,Keiondre Jones,Florida State,IOL,2024-05-19,,,Florida,ACC,1
+760,744,Mycah Pittman,Utah,WR,2024-05-19,,,Utah,Big 12,1
+761,745,Nay'Quan Wright,South Florida,RB,2024-05-19,,,Florida,FBS - AAC,1
+762,746,Donavon Greene,Wake Forest,WR,2024-05-19,,,North Carolina,ACC,1
+763,747,Jacob Bandes,Washington,DL,2024-05-19,,,Washington,Big Ten,1
+764,749,Treshaun Ward,Kansas State,RB,2024-05-19,,,Kansas,Big 12,1
+765,751,Josh Kelly,Texas Tech,WR,2024-05-19,,,Texas,Big 12,1
+766,162,Dillon Gabriel,Oregon,QB,2024-05-19,,,Oregon,Big Ten,1
+767,128,Trikweze Bridges,Oregon,S,2024-05-19,,,Oregon,Big Ten,1
+768,755,Kris Mitchell,Notre Dame,WR,2024-05-19,,,Indiana,FBS - Independent,1
+769,756,Nate Clifton,USC,DL,2024-05-19,,,California,Big Ten,1
+770,757,Dequan Finn,Baylor,QB,2024-05-19,,,Texas,Big 12,1
+771,758,Jordan Waters,NC State,RB,2024-05-19,,,North Carolina,ACC,1
+772,759,Chico Bennett Jr.,Virginia,LB,2024-05-19,,,Virginia,ACC,1
+773,87,Tahveon Nicholson,Ole Miss,S,2024-05-19,,,Mississippi,SEC,1
+774,762,Payton Thorne,Auburn,QB,2024-05-19,,,Alabama,SEC,1
+775,763,Ali Jennings III,Virginia Tech,WR,2024-05-19,,,Virginia,ACC,1
+776,764,Dante Cephas,Penn State,WR,2024-05-19,,,Pennsylvania,Big Ten,1
+777,766,Bradley Archer,Indiana,TE,2024-05-19,,,Indiana,Big Ten,1
+778,767,Matthew Bedford,Oregon,OT,2024-05-19,,,Oregon,Big Ten,1
+779,12,Eli Cox,Kentucky,IOL,2024-05-19,,,Kentucky,SEC,1
+780,768,Ulysses Bentley IV,Ole Miss,RB,2024-05-19,,,Mississippi,SEC,1
+781,113,Ricky Barber,UCF,DL,2024-05-19,,,Florida,Big 12,1
+782,771,Nick Jackson,Iowa,LB,2024-05-19,,,Iowa,Big Ten,1
+783,772,Brett Gabbert,Miami (OH),QB,2024-05-19,,,Ohio,FBS - MAC,1
+784,773,Malcolm Ray,Rutgers,DL,2024-05-19,,,New Jersey,Big Ten,1
+785,774,Isheem Young,North Texas,S,2024-05-19,,,Texas,FBS - AAC,1
+786,775,Tyrone Broden,Arkansas,WR,2024-05-19,,,Arkansas,SEC,1
+787,777,Demetrius Knight,South Carolina,LB,2024-05-19,,,South Carolina,SEC,1
+788,778,DeAndre Jules,South Carolina,DL,2024-05-19,,,South Carolina,SEC,1
+789,779,Trace Ford,Oklahoma,EDGE,2024-05-19,,,Oklahoma,SEC,1
+790,780,Ben Coleman,Arizona State,IOL,2024-05-19,,,Arizona,Big 12,1
+791,781,Melquan Stovall,Arizona State,WR,2024-05-19,,,Arizona,Big 12,1
+792,782,Garmon Randolph,Baylor,EDGE,2024-05-19,,,Texas,Big 12,1
+793,783,Caleb Etienne,BYU,OT,2024-05-19,,,Utah,Big 12,1
+794,784,Jeremiah Byers,Florida State,OT,2024-05-19,,,Florida,ACC,1
+795,785,Maurice Smith,Florida State,IOL,2024-05-19,,,Florida,ACC,1
+796,786,Darius Washington,Florida State,OT,2024-05-19,,,Florida,ACC,1
+797,787,Chase Lane,Georgia Tech,WR,2024-05-19,,,Georgia,ACC,1
+798,788,Zach Calzada,Incarnate Word,QB,2024-05-19,,,Texas,FCS,1
+799,789,Darrell Simmons Jr.,Iowa State,IOL,2024-05-19,,,Iowa,Big 12,1
+800,790,Jared Harrison-Hunte,Miami (FL),DL,2024-05-19,,,Florida,ACC,1
+801,791,Jeremy James,Ole Miss,OT,2024-05-19,,,Mississippi,SEC,1
+802,792,David Spaulding,South Carolina,CB,2024-05-19,,,South Carolina,SEC,1
+803,793,Rodrigues Clark,Southern Miss,RB,2024-05-19,,,Mississippi,FBS - CUSA,1
+804,794,Elijah Simmons,Tennessee,DL,2024-05-19,,,Tennessee,SEC,1
+805,795,Collin Schlee,UCLA,QB,2024-05-19,,,California,Big Ten,1
+806,796,Micah Bernard,Utah,RB,2024-05-19,,,Utah,Big 12,1
+807,797,Justin Ball,Mississippi State,TE,2024-05-19,,,Mississippi,SEC,1
+808,798,Antonio Clary,Virginia,S,2024-05-19,,,Virginia,ACC,1
+809,800,Kurtis Rourke,Indiana,QB,2024-05-19,,,Indiana,Big Ten,1
+810,801,Jacob Dobbs,Holy Cross,LB,2024-05-19,,,Massachusetts,FCS,1
+811,802,Kendall Bohler,Florida A&M,CB,2024-05-19,,,Florida,FCS,1
+812,803,Josh Williams,LSU,RB,2024-05-19,,,Louisiana,SEC,1
+813,804,Isaiah Neyor,Nebraska,WR,2024-05-19,,,Nebraska,Big Ten,1
+814,806,Max Brosmer,Minnesota,QB,2024-05-19,,,Minnesota,Big Ten,1
+815,807,Joey Slackman,Florida,DL,2024-05-19,,,Florida,SEC,1
+816,17,Hudson Clark,Arkansas,S,2024-05-19,,,Arkansas,SEC,1
+817,809,Kam Alexander,Oregon,CB,2024-05-19,,,Oregon,Big Ten,1
+818,810,Jared Penning,Northern Iowa,OT,2024-05-19,,,Iowa,FCS,1
+819,811,Da'Quan Felton,Virginia Tech,WR,2024-05-19,,,Virginia,ACC,1
+820,813,Tyreke Johnson,Nebraska,CB,2024-05-19,,,Nebraska,Big Ten,1
+821,155,Cameron Rising,Utah,QB,2024-05-19,,,Utah,Big 12,1
+822,815,Tyler Shough,Louisville,QB,2024-05-19,,,Kentucky,ACC,1
+823,816,Casey Thompson,Oklahoma,QB,2024-05-19,,,Oklahoma,SEC,1
+824,817,Dennis Briggs Jr.,Florida State,DL,2024-05-19,,,Florida,ACC,1
+825,818,Jack Tuttle,Michigan,QB,2024-05-19,,,Michigan,Big Ten,1
+826,819,Gerry Bohanon,BYU,QB,2024-05-19,,,Utah,Big 12,1
+827,820,Dawson Jaramillo,NC State,OT,2024-05-19,,,North Carolina,ACC,1
+828,821,Spencer Petras,Utah State,QB,2024-05-19,,,Utah,FBS - Mountain West,1
+829,824,Jacob Mangum-Farrar,Indiana,LB,2024-05-19,,,Indiana,Big Ten,1
+830,825,Karene Reid,Utah,LB,2024-05-19,,,Utah,Big 12,1
+831,827,Mike O'Laughlin,Houston,TE,2024-05-19,,,Texas,Big 12,1
+832,828,Darnell Jefferies,Minnesota,DL,2024-05-19,,,Minnesota,Big Ten,1
+833,829,Trey Morrison,Oklahoma,S,2024-05-19,,,Oklahoma,SEC,1
+834,830,Campbell Barrington,Baylor,IOL,2024-05-19,,,Texas,Big 12,1
+835,831,Connor Pay,BYU,IOL,2024-05-19,,,Utah,Big 12,1
+836,832,Sam Pinckney,Coastal Carolina,WR,2024-05-19,,,South Carolina,FCS,1
+837,833,Montre Miller,West Virginia,CB,2024-05-19,,,West Virginia,Big 12,1
+838,834,Jermayne Lole,Louisville,DL,2024-05-19,,,Kentucky,ACC,1
+839,835,Tyneil Hopper,Michigan State,TE,2024-05-19,,,Michigan,Big Ten,1
+840,836,Kam Butler,Virginia,EDGE,2024-05-19,,,Virginia,ACC,1
+841,837,Justin Wright,Oklahoma State,LB,2024-05-19,,,Oklahoma,Big 12,1
+842,838,Abdul-Fatai Ibrahim,Bowling Green,WR,2024-05-19,,,Ohio,FBS - MAC,1
+843,840,Tyler Batty,BYU,EDGE,2024-05-19,,,Utah,Big 12,1
+844,841,Noah Daniels,TCU,CB,2024-05-19,,,Texas,Big 12,1
+845,842,Levani Damuni,Utah,LB,2024-05-19,,,Utah,Big 12,1
+846,843,Keenan Pili,Tennessee,LB,2024-05-19,,,Tennessee,SEC,1
+847,846,David Walker,Central Arkansas,DL,2024-05-19,,,Arkansas,FCS,1

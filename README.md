@@ -17,6 +17,11 @@ Running the scraper auto-detects the draft year from the page title (e.g. `2027`
 | `{year}BoardInfo.csv` | Daily board metadata log (`ScrapeDate,BigBoardsUsed,MockDraftsUsed,TeamBasedMockDraftsUsed,ProspectCount,LastUpdated`) |
 | `{year}SchoolInfo.csv` | Daily top-school summary log (`ScrapeDate,NumberOfSchools,TopSchool,TopProjectedPoints,ProspectCountForTopSchool`) |
 
+### Historical Archive
+
+* **`ranks/2022/` – `ranks/2026/`**: Archived snapshots migrated from `zo0o0ot/prospect-scraper-mddb-2022` (Mock Draft Database consensus big boards).
+* **`ranks/2027/` onward**: Fresh time series sourced exclusively from NFL Stock Exchange (`nflseshow.com/big-board`).
+
 ## Normalization Rules
 
 * **All prospects included:** Explicit `predictiveRank` values come first (`1..N`), followed by unranked pool entries (`predictiveRank: null`) assigned sequential array ranks (`1` projected point each beyond rank 300).
