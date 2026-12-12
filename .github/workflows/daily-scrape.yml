@@ -1,0 +1,55 @@
+name: Daily NFLSE Big Board Scrape
+
+on:
+  schedule:
+    # 13:00 UTC = 7:00 AM CST / 8:00 AM CDT daily
+    - cron: "0 13 * * *"
+  workflow_dispatch:
+    inputs:
+      allow_unmapped:
+        description: "Commit even if an unmapped school is found"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-scrape
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Scrape NFLSE Big Board
+        run: |
+          if [ "${{ inputs.allow_unmapped }}" = "true" ]; then
+            python3 -m scraper
+          else
+            python3 -m scraper --fail-on-unmapped
+          fi
+
+      - name: Commit and push updated ranks
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ranks/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          TODAY=$(TZ=America/Chicago date +%Y-%m-%d)
+          git commit -m "chore(ranks): daily NFLSE scrape ${TODAY}"
+          git push
